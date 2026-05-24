@@ -1,0 +1,35 @@
+{
+  "vata": {
+    "name": "Vata",
+    "qualities": ["Creative", "Fast thinker", "Enthusiastic"],
+    "physical_traits": ["Thin body", "Dry skin", "Cold hands/feet"],
+    "mental_traits": ["Anxiety-prone", "Fast but scattered mind"],
+    "imbalances": ["Constipation", "Insomnia", "Joint pain"],
+    "health_risks": ["Nervous system issues", "Gas & bloating"],
+    "advice": ["Warm food", "Regular routine", "Meditation"],
+    "exercise_tips": ["Light yoga", "Walking"],
+    "seasonal_effects": "Winter me Vata badhta hai"
+  },
+  "pitta": {
+    "name": "Pitta",
+    "qualities": ["Focused", "Disciplined", "Sharp intellect"],
+    "physical_traits": ["Warm body", "Oily skin", "Strong digestion"],
+    "mental_traits": ["Short tempered", "Perfectionist"],
+    "imbalances": ["Acidity", "Skin rashes", "Irritation"],
+    "health_risks": ["Ulcers", "Inflammation"],
+    "advice": ["Cool drinks", "Less spicy food"],
+    "exercise_tips": ["Swimming", "Moderate yoga"],
+    "seasonal_effects": "Summer me Pitta badhta hai"
+  },
+  "kapha": {
+    "name": "Kapha",
+    "qualities": ["Calm", "Grounded", "Stable"],
+    "physical_traits": ["Heavy build", "Soft skin", "Slow metabolism"],
+    "mental_traits": ["Calm but slow", "Loyal"],
+    "imbalances": ["Weight gain", "Cold & cough", "Laziness"],
+    "health_risks": ["Diabetes", "Respiratory issues"],
+    "advice": ["Warm food", "Active lifestyle"],
+    "exercise_tips": ["Cardio", "Running", "Surya namaskar"],
+    "seasonal_effects": "Spring me Kapha badhta hai"
+  }
+}

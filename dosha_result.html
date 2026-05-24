@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Your Dosha Result – AyurSphere</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+  body { margin: 0; padding: 0; background: #eef3ec; font-family: "Segoe UI", sans-serif; }
+  .container { max-width: 480px; margin: auto; background: #fff; min-height: 100vh; padding: 20px; }
+  .title { text-align: center; font-size: 24px; font-weight: 600; color: #2e4a2e; margin-top: 10px; }
+  .dosha-box { background: #e5f2e0; padding: 15px; border-radius: 12px; margin-top: 15px; color: #2d3d2d; }
+  .sub { font-weight: bold; margin-top: 12px; margin-bottom: 4px; color: #2f4f2f; }
+  ul { padding-left: 20px; }
+  .btn { margin-top: 20px; width: 100%; padding: 14px; background: #2f6f48; color: white; border-radius: 10px; font-size: 16px; border: none; cursor: pointer; }
+  .btn:hover { background: #245b39; }
+  .btn-red { background-color: red !important; margin-top: 10px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+  <h2 class="title">🌿 Your Ayurvedic Dosha Report</h2>
+  <canvas id="doshaChart" style="margin-top: 20px;"></canvas>
+  <div id="resultBox" class="dosha-box"></div>
+  <button class="btn" onclick="window.location.href='dosha_quiz.html'">Take Quiz Again</button>
+  <button class="btn btn-red" onclick="window.location.href='index.html'">HOME</button>
+</div>
+
+<script>
+(async () => {
+  // 1️⃣ Get scores from URL
+  const urlParams = new URLSearchParams(window.location.search);
+  const vata = parseInt(urlParams.get("v")) || 0;
+  const pitta = parseInt(urlParams.get("p")) || 0;
+  const kapha = parseInt(urlParams.get("k")) || 0;
+  const scores = { vata, pitta, kapha };
+
+  // 2️⃣ Determine dominant dosha
+  let dominant = "Vata";
+  let max = vata;
+  if (pitta > max) { dominant = "Pitta"; max = pitta; }
+  if (kapha > max) { dominant = "Kapha"; max = kapha; }
+
+  // 3️⃣ Fetch JSON data
+  const [traitsRes, foodsRes, routineRes] = await Promise.all([
+    fetch('dosha_traits.json'), 
+    fetch('dosha_foods.json'), 
+    fetch('personalized_routine.json')
+  ]);
+
+  const traits = await traitsRes.json();
+  const foods = await foodsRes.json();
+  const routine = await routineRes.json();
+
+  // 4️⃣ Fill result box dynamically
+  const rb = document.getElementById("resultBox");
+  const d = dominant.toLowerCase();
+
+  rb.innerHTML = `
+    <h3 style="margin-top:0;">Your dominant dosha: <b>${traits[d].name}</b></h3>
+    <p><b>Qualities:</b> ${traits[d].qualities.join(", ")}</p>
+    <p><b>Physical Traits:</b> ${traits[d].physical_traits.join(", ")}</p>
+    <p><b>Mental Traits:</b> ${traits[d].mental_traits.join(", ")}</p>
+    <p><b>Imbalances:</b> ${traits[d].imbalances.join(", ")}</p>
+    <p><b>Health Risks:</b> ${traits[d].health_risks.join(", ")}</p>
+    <p><b>Advice:</b> ${traits[d].advice.join(", ")}</p>
+    <p><b>Exercise Tips:</b> ${traits[d].exercise_tips.join(", ")}</p>
+    <p><b>Seasonal Effects:</b> ${traits[d].seasonal_effects}</p>
+
+    <p class="sub">✔ Recommended Foods:</p>
+    <ul>
+      ${Object.entries(foods[d].good).map(([cat, list]) => `<li><b>${cat}:</b> ${list.join(", ")}</li>`).join("")}
+    </ul>
+
+    <p class="sub">✖ Avoid Foods:</p>
+    <ul>
+      ${Object.entries(foods[d].avoid).map(([cat, list]) => `<li><b>${cat}:</b> ${list.join(", ")}</li>`).join("")}
+    </ul>
+
+    <p class="sub">📅 Personalized Routine:</p>
+    <ul>
+      ${Object.entries(routine[d]).map(([time, list]) => `<li><b>${time.charAt(0).toUpperCase()+time.slice(1)}:</b> <ul>${list.map(i => `<li>${i}</li>`).join("")}</ul></li>`).join("")}
+    </ul>
+  `;
+
+  // 5️⃣ Draw radar chart
+  new Chart(document.getElementById("doshaChart"), {
+    type: "radar",
+    data: {
+      labels: ["Vata", "Pitta", "Kapha"],
+      datasets: [{
+        label: "Your Dosha Balance",
+        data: [vata, pitta, kapha],
+        borderWidth: 2,
+        pointRadius: 4,
+        fill: true
+      }]
+    },
+    options: {
+      scales: {
+        r: {
+          suggestedMin: 0,
+          suggestedMax: Math.max(vata, pitta, kapha) + 10
+        }
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>

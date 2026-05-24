@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "question": "Aapki skin (त्वचा) ko dhup (sun) se kitni asani se tan (jalna) ho jaata hai?",
+    "options": [
+      { "text": "Jaldi nahi hota", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Bahut jaldi lal (red) ho jaati hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere-dheere tan hota hai, par jalti nahi", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Aapki aankhon (eyes) ki nature kaisi hai?",
+    "options": [
+      { "text": "Dry, choti, aur hamesha chanchal", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Sharp, medium size, aur jaldi red/inflamed ho jaati hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Badi, aakarshak, aur thodi watery (geeli)", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Aapke nails (naakhoon) kaise hain?",
+    "options": [
+      { "text": "Dry, rough, aur jaldi toot jaate hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Soft, pink, aur kabhi-kabhi jaldi bade hote hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Strong, smooth, aur thick", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Aapki neend (sleep) ki quality kaisi hai?",
+    "options": [
+      { "text": "Bahut light, jaldi toot jaati hai, aur yaad rehta hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Moderate, kabhi-kabhi garam ya tez sapne aate hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Deep, lambi, aur subah uthne mein mushkil hoti hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Aapka energy level din bhar kaisa rehta hai?",
+    "options": [
+      { "text": "Fluctuating (badalta rehta hai), kabhi tez kabhi low", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "High aur consistent, par jaldi gussa aata hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Stable aur steady, thoda slow", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Aapki body temperature ki tolerance kaisi hai?",
+    "options": [
+      { "text": "Thand bilkul bardasht nahi hoti", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Garmi bilkul bardasht nahi hoti", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dono ko handle kar leta hoon, thandi pasand hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Jab aapka khana miss ho jaata hai, toh aapko kaisa feel hota hai?",
+    "options": [
+      { "text": "Weakness, nervousness, aur bloating feel hoti hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Gussa, irritation, aur acidity feel hoti hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Zyada farak nahi padta, aaram se wait kar sakta hoon", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Aapki joints (jod) ki nature kaisi hai?",
+    "options": [
+      { "text": "Jaldi awaz aati hai (creaking), dry, aur thoda dard", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Loose aur flexible, par garam ho jaate hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Thick, stable, aur achche se lubricated", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Aapki speech (bol-chaal) ki speed kaisi hai?",
+    "options": [
+      { "text": "Bahut tez, chanchal, aur baat karte hue haath hilaate hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Clear, precise, aur convincing", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere, aaraam se, aur smooth", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Aapko konsa taste (rasa) sabse zyada pasand hai?",
+    "options": [
+      { "text": "Meetha (sweet), khatta (sour), aur namkeen (salty)", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Meetha (sweet), kadwa (bitter), aur astringent (kasaila)", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Teekha (pungent), kadwa (bitter), aur astringent (kasaila)", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Aapka natural talent kya hai?",
+    "options": [
+      { "text": "Creative ideas, art, aur imagination", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Leadership, analysis, aur organizing", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Pyaar, care, aur strong stamina/endurance", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Aapki lips (hont) aur chehra kaisa rehta hai?",
+    "options": [
+      { "text": "Dry, chotey, aur jaldi fat'te hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Red, aur jaldi pimples ho jaate hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Smooth, thode mote, aur cool", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Aapki immunity (bimari se ladne ki shakti) kaisi hai?",
+    "options": [
+      { "text": "Irregular, jaldi shuru, jaldi theek (ya nahi)", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Tez, fever tez aata hai, aur garam hota hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Strong aur stable, par jab bimari hoti hai toh lambi chalti hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Aapka dil (heart) ya khoon (blood) ka circulation kaisa hai?",
+    "options": [
+      { "text": "Palpitations, tez dhadkan, ya cold hands/feet", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Garam khoon, high blood pressure (BP) ka risk, ya jald gussa", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow, par smooth, congestions (jamaav) ka risk", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Aapke emotions (bhavnaayein) kaise hain?",
+    "options": [
+      { "text": "Jaldi badalte hain, mood swings hote hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Tez aur intense, jaldi gussa ya jalan (jealousy) hoti hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere aur stable, aasaani se hurt nahi hote", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Aapko konsa mausam (season) sabse mushkil lagta hai?",
+    "options": [
+      { "text": "Dry aur cold (sardiyon ka mausam)", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Garmi aur tez dhup (summer)", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Rainy aur wet (monsoon/spring)", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Aapka pachan (digestion) generally kaisa rehta hai?",
+    "options": [
+      { "text": "Irregular, gas, aur bloating zyada hoti hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Tez aur strong, bahut zyada kha sakta hoon", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow, par stable, heaviness jaldi aati hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Aapki decision lene ki power kya hai?",
+    "options": [
+      { "text": "Bahut confused, jaldi-jaldi decisions badalta hoon", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Clear, logical, aur quick decision maker", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere, aaraam se sochta hoon, par solid decision", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Aapki aankhon ke neeche dark circles/hollows kaise hain?",
+    "options": [
+      { "text": "Hollow, dark, aur jaldi dikhte hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Kabhi-kabhi red ya slightly yellow", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Less common, smooth skin", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Aapke haath-pairon mein kaisa ehsaas rehta hai?",
+    "options": [
+      { "text": "Jaldi sunn (numb) ho jaate hain, ya tingling sensation", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Jalan (burning) ya garmi zyada lagti hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Bhari (heavy) aur thande/cool rehte hain", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Aapko kitna samay (time) lagta hai kisi naye environment mein adjust hone mein?",
+    "options": [
+      { "text": "Bahut mushkil se ya bilkul nahi ho paata", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Jaldi adjust ho jaata hoon, par gussa aa sakta hai agar kaam slow ho", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slowly adjust hota hoon, par ek baar ho gaya toh permanent", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Aapki body mein Ama (toxins) ka accumulation kaisa hai?",
+    "options": [
+      { "text": "Hamesha thoda gas aur rukha-rukha feel hota hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Jaldi bukhar (fever) ya infection ho jaata hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Zyada mucus, coating on tongue, aur heaviness rehti hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Aapki pasand ki exercise/activity kaisi hai?",
+    "options": [
+      { "text": "Light, dynamic, jaise dance ya light yoga", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Competitive, intense, jaise running ya gym", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow, easy, jaise walking ya strength training", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Aapko konsa swaad (taste) bilkul nahi pasand?",
+    "options": [
+      { "text": "Teekha (pungent), kadwa (bitter), aur astringent (kasaila)", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Khatta (sour), namkeen (salty), aur teekha (pungent)", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Meetha (sweet), khatta (sour), aur namkeen (salty)", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Aapki skin par til (moles) aur freckles kitne hain?",
+    "options": [
+      { "text": "Bahut kam ya bilkul nahi", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Zyada, khaas kar brown ya red colour ke", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Bahut kam, skin clear aur smooth", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Aapka khana kitni baar skip hota hai?",
+    "options": [
+      { "text": "Aksar, bhookh irregular hone ki wajah se", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Kabhi nahi, skip hone par acidity ho jaati hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Kabhi-kabhi, jab busy hota hoon tab", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Aapka body weight kitni jaldi change hota hai?",
+    "options": [
+      { "text": "Bahut jaldi badhta aur kam hota hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Moderate changes, balanced metabolism", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Bahut mushkil se kam hota hai, jaldi badhta hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Aapko kaisa environment ya jagah pasand hai?",
+    "options": [
+      { "text": "Shaant aur aaraamdayak jagah", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Cool, water-based, ya mountain area", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Thodi garam, dry, aur stable jagah", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Aapki body ki thirst (pyaas) kaisi hai?",
+    "options": [
+      { "text": "Irregular, kabhi bahut zyada kabhi kam", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Tez aur hamesha zyada paani peene ki ichha", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Kam, thodi mushkil se paani peeta hoon", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Aapke sapne (dreams) kaise hote hain?",
+    "options": [
+      { "text": "Flying, running, ya dar (fear) wale sapne", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Tez, intense, action, ya fire/light wale sapne", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Calm, watery, aur emotional sapne", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Aapka immune response (jab infection ho) kaisa hota hai?",
+    "options": [
+      { "text": "Weakness aur thakan zyada", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "High fever, inflammation, aur jaldi theek hone ki koshish", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow start, zyada mucus, par recovery time zyada", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Aapka financial approach (paisa) kaisa hai?",
+    "options": [
+      { "text": "Impulsive spender, save karna mushkil hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Smart investor, high-quality chizon par kharch karta hoon", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Careful saver, stability zyada pasand hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Aapko konsa rang (colour) sabse zyada pasand hai?",
+    "options": [
+      { "text": "Warm colours (red, yellow) aur dark colours", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Cool colours (blue, green) aur white", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Soft, pastel colours, aur light shades", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Aapka stress management style kya hai?",
+    "options": [
+      { "text": "Avoid karna ya bhaag jaana", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Control mein lena ya gusse mein react karna", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere-dheere adjust karna ya ignore karna", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Aapki skin jaldi theek hoti hai ya nahi?",
+    "options": [
+      { "text": "Wounds dry aur irregular tarah se theek hote hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Jaldi theek hoti hai, par red scars reh jaate hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere theek hoti hai, par smooth rehti hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Aapki aawaz (voice) ki quality kya hai?",
+    "options": [
+      { "text": "Thin, rough, aur jaldi thak jaati hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Sharp, clear, aur commanding", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Deep, melodious, aur resonant", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Aapke haath-pairon mein thand ya garmi ka ehsaas kya hai?",
+    "options": [
+      { "text": "Hamesha thanda aur rukha", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Hamesha garam aur thoda paseena", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Cool aur thoda geela (moist)", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Aapki physical endurance (stamina) kaisa hai?",
+    "options": [
+      { "text": "Sprint running jaisa - tez shuru, par jaldi out", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Moderate, acchi strength, par jaldi gussa aata hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Marathon running jaisa - slow, par long-lasting", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Aapko kaisa temperature pasand hai khaane mein?",
+    "options": [
+      { "text": "Hamesha garam (hot) khaana pasand hai", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Thanda (cool) khaana ya drinks pasand hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Warm aur heavy khaana pasand hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Aapka immune system bimari ko kaise deal karta hai?",
+    "options": [
+      { "text": "Bimari aati jaati rehti hai, koi pattern nahi", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Inflammation, fever, aur pitta ke symptoms zyada hote hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow shuruat, zyada mucus, aur recovery time zyada", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Aapka natural tendency kya hai jab koi mushkil aati hai?",
+    "options": [
+      { "text": "Worry karna, nervous ho jaana", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Solve karna, criticize karna", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Avoid karna, ya doosron par depend karna", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Aapki bowel movements (shauch) kaisi hain?",
+    "options": [
+      { "text": "Irregular, dry, aur constipation ka issue", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Frequent, loose, aur jaldi ho jaati hain", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow, sticky, aur regular", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Aapke lips (hont) kaise hain?",
+    "options": [
+      { "text": "Patle, dry, aur jaldi fat'te hain", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Soft, red, aur thode sensitive", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Bade, full, aur smooth", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Aapka face/expression kaisa rehta hai?",
+    "options": [
+      { "text": "Expressive, chanchal, aur nervous", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Focussed, intense, aur determined", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Calm, soft, aur relaxed", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Aapki physical appearance kaisi hai?",
+    "options": [
+      { "text": "Patle, lamba, aur jaldi weight nahi badhta", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Medium frame, muscular, aur accha metabolism", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Bhari, round, aur easily weight gain hota hai", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Aapka blood pressure (BP) generally kaisa rehta hai?",
+    "options": [
+      { "text": "Low ya fluctuating", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "High ya high hone ka risk", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Normal aur stable", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Aapko konsi cheez sabse zyada motivate karti hai?",
+    "options": [
+      { "text": "Freedom, change, aur excitement", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Success, recognition, aur achievement", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Security, stability, aur love", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Aapko konsa taste zyada khaane ki ichha hoti hai?",
+    "options": [
+      { "text": "Khatta (sour), meetha (sweet), aur namkeen (salty)", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Kadwa (bitter), meetha (sweet), aur astringent (kasaila)", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Teekha (pungent), astringent (kasaila), aur kadwa (bitter)", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Aapki aadat (habit) kaisi hai?",
+    "options": [
+      { "text": "Quickly start karta hoon, par jaldi chhod deta hoon", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Focussed, goal-oriented, aur jaldi achieve karna", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Slow shuruat, par long-term mein consistent", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Aapki skin (त्वचा) ko dhup (sun) se kitni asani se tan (jalna) ho jaata hai?",
+    "options": [
+      { "text": "Jaldi nahi hota", "vata": 1, "pitta": 0, "kapha": 0 },
+      { "text": "Bahut jaldi lal (red) ho jaati hai", "vata": 0, "pitta": 1, "kapha": 0 },
+      { "text": "Dheere-dheere tan hota hai, par jalti nahi", "vata": 0, "pitta": 0, "kapha": 1 }
+    ]
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Dr. Aparna Singh",
+    "specialization": "Diet & Lifestyle (Ahar Vihar)",
+    "experience": "15 years",
+    "location": "Bangalore",
+    "rating": 4.9,
+    "treats": ["Obesity (Sthaulya)", "Diabetes (Madhumeha)"],
+    "image": "doctor3.jpg"
+  },
+  {
+    "name": "Dr. Vishwas Rao",
+    "specialization": "Kshara Sutra & Surgery (Shalya)",
+    "experience": "18 years",
+    "location": "Hyderabad",
+    "rating": 4.7,
+    "treats": ["Piles/Hemorrhoids (Arsha)", "Anal Fistula (Bhagandara)"],
+    "image": "doctor4.jpg"
+  },
+  {
+    "name": "Dr. Neha Kapoor",
+    "specialization": "Infertility & Women's Health (Stri Roga)",
+    "experience": "10 years",
+    "location": "Pune",
+    "rating": 4.5,
+    "treats": ["PCOD", "Menstrual Pain (Kashtartava)"],
+    "image": "doctor5.jpg"
+  },
+  {
+    "name": "Dr. Rohit Verma",
+    "specialization": "Herbo-Mineral Preparations (Rasa Shastra)",
+    "experience": "22 years",
+    "location": "Jaipur",
+    "rating": 4.8,
+    "treats": ["Arthritis (Sandhivata)", "Chronic Fatigue Syndrome (Kshaya)"],
+    "image": "doctor6.jpg"
+  },
+  {
+    "name": "Dr. Preeti Das",
+    "specialization": "Pediatrics (Kaumarbhritya)",
+    "experience": "8 years",
+    "location": "Kolkata",
+    "rating": 4.7,
+    "treats": ["Stomach Worms (Krimi)", "Digestive Issues (Ajirna) in kids"],
+    "image": "doctor7.jpg"
+  },
+  {
+    "name": "Dr. Sanjay Bhatt",
+    "specialization": "Eye & ENT (Shalakya Tantra)",
+    "experience": "14 years",
+    "location": "Ahmedabad",
+    "rating": 4.6,
+    "treats": ["Sinusitis (Pinasa)", "Vision Problems (Drishti Dosha)"],
+    "image": "doctor8.jpg"
+  },
+  {
+    "name": "Dr. Tanya Reddy",
+    "specialization": "Dermatology (Twacha Roga)",
+    "experience": "11 years",
+    "location": "Chennai",
+    "rating": 4.9,
+    "treats": ["Psoriasis (Kitibha)", "Eczema (Vicharchika)"],
+    "image": "doctor9.jpg"
+  },
+  {
+    "name": "Dr. Alok Yadav",
+    "specialization": "Toxicology (Agada Tantra)",
+    "experience": "16 years",
+    "location": "Lucknow",
+    "rating": 4.5,
+    "treats": ["Skin Rashes (Kushta)", "Poisoning after-effects"],
+    "image": "doctor10.jpg"
+  },
+  {
+    "name": "Dr. Sunita Goswami",
+    "specialization": "Geriatrics (Vrudhatva Chikitsa)",
+    "experience": "19 years",
+    "location": "Bhubaneswar",
+    "rating": 4.8,
+    "treats": ["Osteoporosis (Asthi Kshaya)", "Insomnia (Anidra)"],
+    "image": "doctor11.jpg"
+  },
+  {
+    "name": "Dr. Arjun Nair",
+    "specialization": "Mental Health (Mano Roga)",
+    "experience": "13 years",
+    "location": "Kochi",
+    "rating": 4.7,
+    "treats": ["Anxiety/Stress (Chinta)", "Depression (Vishada)"],
+    "image": "doctor12.jpg"
+  },
+  {
+    "name": "Dr. Ritu Bhardwaj",
+    "specialization": "Panchakarma Specialist",
+    "experience": "17 years",
+    "location": "Chandigarh",
+    "rating": 4.9,
+    "treats": ["Rheumatoid Arthritis", "Gout (Vatarakta)"],
+    "image": "doctor13.jpg"
+  },
+  {
+    "name": "Dr. Vikas Deshmukh",
+    "specialization": "Spine & Joint Care (Asthi Sandhi)",
+    "experience": "10 years",
+    "location": "Nagpur",
+    "rating": 4.6,
+    "treats": ["Sciatica (Gridhrasi)", "Cervical Spondylosis"],
+    "image": "doctor14.jpg"
+  },
+  {
+    "name": "Dr. Maya Swaminathan",
+    "specialization": "Preventive Cardiology",
+    "experience": "20 years",
+    "location": "Coimbatore",
+    "rating": 4.8,
+    "treats": ["High Blood Pressure", "Bad Cholesterol (Meda Dushti)"],
+    "image": "doctor15.jpg"
+  },
+  {
+    "name": "Dr. Himanshu Jain",
+    "specialization": "Renal & Urinary Disorders",
+    "experience": "11 years",
+    "location": "Indore",
+    "rating": 4.5,
+    "treats": ["Kidney Stones (Mutrashmari)", "Urinary Tract Infection"],
+    "image": "doctor16.jpg"
+  },
+  {
+    "name": "Dr. Geeta Pillai",
+    "specialization": "Gastroenterology (Grahani Roga)",
+    "experience": "14 years",
+    "location": "Trivandrum",
+    "rating": 4.7,
+    "treats": ["IBS (Grahani)", "Peptic Ulcer (Parinamasoola)"],
+    "image": "doctor17.jpg"
+  },
+  {
+    "name": "Dr. Charan Singh",
+    "specialization": "Sexual Health (Vajikarana)",
+    "experience": "9 years",
+    "location": "Amritsar",
+    "rating": 4.6,
+    "treats": ["Erectile Dysfunction (Klaibya)", "Premature Ejaculation"],
+    "image": "doctor18.jpg"
+  },
+  {
+    "name": "Dr. Madhavi Kulkarni",
+    "specialization": "Respiratory Medicine (Shwasa Roga)",
+    "experience": "16 years",
+    "location": "Mumbai",
+    "rating": 4.9,
+    "treats": ["Asthma (Tamaka Shwasa)", "Chronic Cough (Kasa)"],
+    "image": "doctor19.jpg"
+  },
+  {
+    "name": "Dr. Gautam Hegde",
+    "specialization": "Hair & Scalp Specialist",
+    "experience": "12 years",
+    "location": "Bangalore",
+    "rating": 4.5,
+    "treats": ["Hair Fall (Khalitya)", "Dandruff (Darunaka)"],
+    "image": "doctor20.jpg"
+  },
+  {
+    "name": "Dr. Shreya Joshi",
+    "specialization": "Metabolic Disorders",
+    "experience": "18 years",
+    "location": "Pune",
+    "rating": 4.7,
+    "treats": ["Thyroid Dysfunction", "Anemia (Pandu)"],
+    "image": "doctor21.jpg"
+  },
+  {
+    "name": "Dr. Kamal Prakash",
+    "specialization": "General Ayurveda",
+    "experience": "25 years",
+    "location": "Varanasi",
+    "rating": 4.9,
+    "treats": ["Fever (Jwara)", "General Wellness"],
+    "image": "doctor22.jpg"
+  },
+  {
+    "name": "Dr. Lisa D'Souza",
+    "specialization": "Cosmetic & Skin Care (Soundarya)",
+    "experience": "10 years",
+    "location": "Goa",
+    "rating": 4.6,
+    "treats": ["Pimples/Acne (Yuvana Pidaka)", "Anti-aging"],
+    "image": "doctor23.jpg"
+  },
+  {
+    "name": "Dr. Harish Menon",
+    "specialization": "Panchakarma Specialist",
+    "experience": "14 years",
+    "location": "Chennai",
+    "rating": 4.8,
+    "treats": ["Vata Imbalance", "Chronic Joint Pain"],
+    "image": "doctor24.jpg"
+  },
+  {
+    "name": "Dr. Suman Devi",
+    "specialization": "Women's Health (Stri Roga)",
+    "experience": "17 years",
+    "location": "Delhi",
+    "rating": 4.7,
+    "treats": ["Leucorrhea (Shweta Pradara)", "Irregular Periods"],
+    "image": "doctor25.jpg"
+  },
+  {
+    "name": "Dr. Paramveer Singh",
+    "specialization": "Mental Health (Mano Roga)",
+    "experience": "11 years",
+    "location": "Chandigarh",
+    "rating": 4.5,
+    "treats": ["Insomnia (Anidra)", "Memory Loss (Smriti Bhramsha)"],
+    "image": "doctor26.jpg"
+  },
+  {
+    "name": "Dr. Divya Iyer",
+    "specialization": "Gastroenterology",
+    "experience": "13 years",
+    "location": "Hyderabad",
+    "rating": 4.6,
+    "treats": ["Constipation (Vibandha)", "Indigestion (Ajirna)"],
+    "image": "doctor27.jpg"
+  },
+  {
+    "name": "Dr. Chetan Rao",
+    "specialization": "Wound & Ulcer Healing (Vrana Ropana)",
+    "experience": "15 years",
+    "location": "Mysore",
+    "rating": 4.8,
+    "treats": ["Diabetic Ulcers", "Non-healing Wounds"],
+    "image": "doctor28.jpg"
+  },
+  {
+    "name": "Dr. Anjali Verma",
+    "specialization": "Neurology (Vata Vyadhi)",
+    "experience": "21 years",
+    "location": "Kolkata",
+    "rating": 4.9,
+    "treats": ["Parkinson's Disease (Kampa Vata)", "Epilepsy (Apasmara)"],
+    "image": "doctor29.jpg"
+  },
+  {
+    "name": "Dr. Mukesh Gupta",
+    "specialization": "Respiratory Medicine",
+    "experience": "9 years",
+    "location": "Lucknow",
+    "rating": 4.5,
+    "treats": ["Tonsillitis (Tundikeri)", "Chronic Sinusitis"],
+    "image": "doctor30.jpg"
+  },
+  {
+    "name": "Dr. Nandini Sharma",
+    "specialization": "Obesity & Metabolism",
+    "experience": "10 years",
+    "location": "Jaipur",
+    "rating": 4.7,
+    "treats": ["Weight Management", "Meda Dhatu Disorders"],
+    "image": "doctor31.jpg"
+  },
+  {
+    "name": "Dr. Vimal Kumar",
+    "specialization": "Pediatrics (Kaumarbhritya)",
+    "experience": "18 years",
+    "location": "Ahmedabad",
+    "rating": 4.6,
+    "treats": ["Allergic Rhinitis in Children", "Nutritional Deficiencies"],
+    "image": "doctor32.jpg"
+  },
+  {
+    "name": "Dr. Lakshmi S.",
+    "specialization": "Rejuvenation (Rasayana)",
+    "experience": "25 years",
+    "location": "Coimbatore",
+    "rating": 4.9,
+    "treats": ["Immunity Boosting", "Anti-aging (Jara)"],
+    "image": "doctor33.jpg"
+  },
+  {
+    "name": "Dr. Pranav Kale",
+    "specialization": "Endocrinology (Metabolic)",
+    "experience": "16 years",
+    "location": "Nagpur",
+    "rating": 4.7,
+    "treats": ["Hypothyroidism", "PCOD"],
+    "image": "doctor34.jpg"
+  },
+  {
+    "name": "Dr. Zara Khan",
+    "specialization": "Skin & Hair (Twacha & Kesh)",
+    "experience": "11 years",
+    "location": "Pune",
+    "rating": 4.8,
+    "treats": ["Alopecia Areata (Indralupta)", "Eczema"],
+    "image": "doctor35.jpg"
+  },
+  {
+    "name": "Dr. Rohan Mathew",
+    "specialization": "Pain Management (Shoola Chikitsa)",
+    "experience": "14 years",
+    "location": "Kochi",
+    "rating": 4.6,
+    "treats": ["Fibromyalgia", "Migraine (Ardhavabhedaka)"],
+    "image": "doctor36.jpg"
+  },
+  {
+    "name": "Dr. Kavita Bansal",
+    "specialization": "Panchakarma Specialist",
+    "experience": "19 years",
+    "location": "Delhi",
+    "rating": 4.8,
+    "treats": ["Detoxification (Shodhana)", "Chronic Diseases"],
+    "image": "doctor37.jpg"
+  },
+  {
+    "name": "Dr. Sudhir Yadav",
+    "specialization": "Ophthalmology (Netra Roga)",
+    "experience": "12 years",
+    "location": "Mumbai",
+    "rating": 4.5,
+    "treats": ["Cataract (Linga Nasha)", "Conjunctivitis (Netra Raga)"],
+    "image": "doctor38.jpg"
+  },
+  {
+    "name": "Dr. Shilpa Hegde",
+    "specialization": "Gastroenterology",
+    "experience": "10 years",
+    "location": "Bangalore",
+    "rating": 4.7,
+    "treats": ["Hyperacidity (Amlapitta)", "Diarrhea (Atisara)"],
+    "image": "doctor39.jpg"
+  },
+  {
+    "name": "Dr. P. Venkatesh",
+    "specialization": "Herbal Medicine",
+    "experience": "22 years",
+    "location": "Chennai",
+    "rating": 4.9,
+    "treats": ["General Immunity", "Respiratory Health"],
+    "image": "doctor40.jpg"
+  },
+  {
+    "name": "Dr. Aarti Choudhary",
+    "specialization": "Women's Health",
+    "experience": "13 years",
+    "location": "Jaipur",
+    "rating": 4.6,
+    "treats": ["Menopause Symptoms", "Hormonal Imbalance"],
+    "image": "doctor41.jpg"
+  },
+  {
+    "name": "Dr. Vivek Anand",
+    "specialization": "Mind-Body Medicine",
+    "experience": "17 years",
+    "location": "Hyderabad",
+    "rating": 4.8,
+    "treats": ["Stress Management", "Addiction Recovery Support"],
+    "image": "doctor42.jpg"
+  },
+  {
+    "name": "Dr. Kiran Bhatia",
+    "specialization": "Joint & Musculoskeletal",
+    "experience": "9 years",
+    "location": "Surat",
+    "rating": 4.5,
+    "treats": ["Low Back Pain (Kati Shoola)", "Ligament Injuries"],
+    "image": "doctor43.jpg"
+  },
+  {
+    "name": "Dr. Rajesh Dubey",
+    "specialization": "Geriatrics & Chronic Care",
+    "experience": "20 years",
+    "location": "Kanpur",
+    "rating": 4.7,
+    "treats": ["General Weakness (Dhatu Kshaya)", "Age-related Vata issues"],
+    "image": "doctor44.jpg"
+  },
+  {
+    "name": "Dr. Farah Mirza",
+    "specialization": "ENT (Shalakya Tantra)",
+    "experience": "11 years",
+    "location": "Lucknow",
+    "rating": 4.6,
+    "treats": ["Tinnitus (Karna Nada)", "Mouth Ulcers (Mukhapaka)"],
+    "image": "doctor45.jpg"
+  },
+  {
+    "name": "Dr. Ashok Patil",
+    "specialization": "Toxicology (Agada Tantra)",
+    "experience": "15 years",
+    "location": "Pune",
+    "rating": 4.8,
+    "treats": ["Heavy Metal Detox", "Environmental Allergies"],
+    "image": "doctor46.jpg"
+  },
+  {
+    "name": "Dr. Mini George",
+    "specialization": "Diet & Nutrition",
+    "experience": "8 years",
+    "location": "Kochi",
+    "rating": 4.5,
+    "treats": ["Anorexia (Aruchi)", "Malnutrition"],
+    "image": "doctor47.jpg"
+  },
+  {
+    "name": "Dr. Siddharth Rao",
+    "specialization": "Renal & Urinary Disorders",
+    "experience": "14 years",
+    "location": "Bangalore",
+    "rating": 4.7,
+    "treats": ["Kidney Stones (Mutrashmari)", "Chronic UTIs"],
+    "image": "doctor48.jpg"
+  },
+  {
+    "name": "Dr. Namita Kapoor",
+    "specialization": "Dermatology",
+    "experience": "16 years",
+    "location": "Delhi",
+    "rating": 4.9,
+    "treats": ["Urticaria/Hives (Sheetapitta)", "Fungal Infection (Dadru)"],
+    "image": "doctor49.jpg"
+  },
+  {
+    "name": "Dr. Rahul Singh",
+    "specialization": "Sexual Health",
+    "experience": "10 years",
+    "location": "Mumbai",
+    "rating": 4.6,
+    "treats": ["Male Infertility", "Libido Issues"],
+    "image": "doctor50.jpg"
+  },
+  {
+    "name": "Dr. Sheetal Verma",
+    "specialization": "Ayurveda & Yoga Therapy",
+    "experience": "13 years",
+    "location": "Rishikesh",
+    "rating": 4.8,
+    "treats": ["Vata Imbalance", "Rejuvenation (Rasayana)"],
+    "image": "doctor51.jpg"
+  },
+  {
+    "name": "Dr. Arjun Reddy",
+    "specialization": "Gastroenterology",
+    "experience": "18 years",
+    "location": "Hyderabad",
+    "rating": 4.7,
+    "treats": ["Hepatitis (Yakrit Shotha)", "Jaundice (Kamala)"],
+    "image": "doctor52.jpg"
+  },
+  {
+    "name": "Dr. Meena Das",
+    "specialization": "Panchakarma Specialist",
+    "experience": "11 years",
+    "location": "Kolkata",
+    "rating": 4.5,
+    "treats": ["Kapha Disorders", "Detoxification"],
+    "image": "doctor53.jpg"
+  },
+  {
+    "name": "Dr. Hemant Joshi",
+    "specialization": "Musculoskeletal",
+    "experience": "21 years",
+    "location": "Ahmedabad",
+    "rating": 4.9,
+    "treats": ["Osteoarthritis", "Gout"],
+    "image": "doctor54.jpg"
+  },
+  {
+    "name": "Dr. Priya Kaur",
+    "specialization": "Women's & Child Health",
+    "experience": "9 years",
+    "location": "Chandigarh",
+    "rating": 4.6,
+    "treats": ["Post-Natal Care", "Pediatric Immunity"],
+    "image": "doctor55.jpg"
+  },
+  {
+    "name": "Dr. Ravi Shankar",
+    "specialization": "Preventive Care",
+    "experience": "16 years",
+    "location": "Varanasi",
+    "rating": 4.8,
+    "treats": ["Seasonal Illnesses", "Lifestyle Management"],
+    "image": "doctor56.jpg"
+  },
+  {
+    "name": "Dr. Fatima Ali",
+    "specialization": "Panchakarma Specialist",
+    "experience": "12 years",
+    "location": "Chennai",
+    "rating": 4.7,
+    "treats": ["Pitta Disorders", "Chronic Skin Diseases"],
+    "image": "doctor57.jpg"
+  },
+  {
+    "name": "Dr. Bhaskar Rao",
+    "specialization": "Endocrinology",
+    "experience": "15 years",
+    "location": "Hyderabad",
+    "rating": 4.6,
+    "treats": ["Diabetes (Madhumeha)", "Obesity"],
+    "image": "doctor58.jpg"
+  },
+  {
+    "name": "Dr. Simran Puri",
+    "specialization": "Mental Health",
+    "experience": "10 years",
+    "location": "Pune",
+    "rating": 4.5,
+    "treats": ["Anxiety (Chinta)", "Sleep Disorders"],
+    "image": "doctor59.jpg"
+  },
+  {
+    "name": "Dr. Rajendra Negi",
+    "specialization": "Joint & Spine Care",
+    "experience": "17 years",
+    "location": "Dehradun",
+    "rating": 4.9,
+    "treats": ["Spondylitis (Manyastambha)", "Chronic Arthritis"],
+    "image": "doctor60.jpg"
+  },
+  {
+    "name": "Dr. Aditi Saxena",
+    "specialization": "Dermatology",
+    "experience": "13 years",
+    "location": "Mumbai",
+    "rating": 4.7,
+    "treats": ["Leukoderma (Shwitra)", "Psoriasis"],
+    "image": "doctor61.jpg"
+  },
+  {
+    "name": "Dr. Joseph Varghese",
+    "specialization": "Herbal Medicine",
+    "experience": "20 years",
+    "location": "Kochi",
+    "rating": 4.8,
+    "treats": ["Cardiovascular Health", "Immunity"],
+    "image": "doctor62.jpg"
+  }
+]

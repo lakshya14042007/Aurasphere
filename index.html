@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyurSphere Clone</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Reset and Font */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f8f4; /* Light green-white background for the page */
+    color: #333;
+}
+
+/* Header/Nav Bar Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #4CAF50; /* Green color for the logo/site name */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+/* Main Content Layout (CSS Grid for Cards) */
+.conditions-container {
+    padding: 50px;
+    display: grid;
+    /* Two columns with equal width, space of 20px between them */
+    grid-template-columns: 1fr 1fr;
+    gap: 30px; /* Space between cards */
+    max-width: 1200px; /* Optional: Sets max width for the content */
+    margin: 0 auto; /* Centers the content */
+}
+
+/* Individual Card Styling */
+.card {
+    background-color: #ffffff; /* White card background */
+    border: 1px solid #e6f0e6; /* Light greenish border */
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    height: 100px; /* Fixed height jaisa screenshot mein hai */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Hover effect */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #1a4d1b; /* Darker green for title */
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 20px 50px;
+    background-color: #f4f8f4; /* Same as body background */
+    border-top: 1px solid #e0e0e0;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #777;
+}
+
+.disclaimer {
+    margin-top: 5px;
+    font-style: italic;
+    color: #999;
+}
+
+/* Optional: To match the specific AyurSphere text color/font */
+.logo, header nav ul li a, .card h3 {
+    /* Adjusted to match the specific green shade in the image */
+    color: #386738; 
+}
+.logo {
+    font-weight: bold;
+}
+
+/* General Setup */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f8f4; /* Light background color */
+    color: #333;
+}
+
+/* --- Header/Nav Styling --- */
+header {
+    display: flex;
+    justify-content: flex-start; /* Items aligned to the left */
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #fff;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #386738; /* Dark green logo text */
+    margin-right: 50px; /* Space between logo and nav links */
+}
+
+.leaf-icon {
+    font-size: 1.2em; /* Makes the emoji slightly bigger */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 15px;
+    font-weight: 400;
+}
+
+nav ul li a.active, nav ul li a:hover {
+    color: #386738;
+    font-weight: 500;
+}
+
+/* --- Hero Section Styling --- */
+.hero-section {
+    background-color: #ffffff; /* White background for the main box */
+    /* To match the curved edges of the white box */
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+    /* Positioning and Sizing */
+    max-width: 90%;
+    margin: 30px auto; /* Centers the box horizontally and adds top margin */
+    padding: 60px 50px; 
+    height: 400px; /* Adjust height as needed */
+    
+    /* Centering the Content inside the box */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Optional: To match the pale green border/outline visible in the image */
+    border: 1px solid #e6f0e6; 
+}
+
+.hero-content {
+    max-width: 700px; /* Restrict text width for better readability */
+}
+
+.hero-content h1 {
+    /* Use a different font for the title for a more distinct look */
+    font-family: 'Playfair Display', serif; 
+    font-size: 48px;
+    color: #386738; /* Dark green title color */
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* --- Search Box Styling --- */
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px; /* Max width for the search bar */
+    margin: 0 auto;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden; /* To keep the border rounded on all sides */
+}
+
+.search-icon {
+    padding: 0 10px;
+    color: #888;
+}
+
+.search-box input[type="text"] {
+    flex-grow: 1; /* Input field takes up most of the space */
+    padding: 12px 0;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    background-color: #386738; /* Dark green button */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+    background-color: #2a502a; /* Slightly darker green on hover */
+}
+
+/* --- Feature Cards Section Styling --- */
+
+/* Main container using Flexbox */
+.feature-cards-section {
+    display: flex;
+    justify-content: space-between; /* Distributes space evenly */
+    gap: 30px; /* Space between cards */
+    max-width: 1200px;
+    margin: 50px auto; /* Centered, with margin above/below */
+    padding: 0 50px; /* Padding for edges */
+}
+
+.feature-card {
+    flex: 1; /* Makes each card take up equal space */
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e6f0e6; /* Light border matching the theme */
+}
+
+.icon-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-icon {
+    font-size: 24px;
+    color: #386738; /* Dark green icon color */
+    margin-right: 15px;
+}
+
+.feature-card h3 {
+    margin: 0;
+    color: #386738;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: #555;
+    min-height: 40px; /* Ensures consistent card height */
+    margin-bottom: 20px;
+}
+
+.action-link {
+    display: inline-block;
+    color: #386738;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.action-link:hover {
+    color: #2a502a;
+}
+
+/* --- Popular Conditions Heading Styling --- */
+.section-heading {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    font-weight: 700;
+    margin: 60px auto 30px auto; /* Adjust top/bottom spacing */
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="leaf-icon">🌿</span> AyurSphere
+        </div>
+        <nav>
+            <ul>
+                <li><a class="active" href="#">Home</a></li>
+                <li><a href="symptoms.html">Symptoms</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="quiz.html">dosha quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1>Welcome to AyurSphere</h1>
+            <p>Discover the wisdom of Ayurveda. Enter your symptoms to find holistic remedies and insights tailored for you.</p>
+            <div class="search-box">
+                <span class="search-icon">🔍</span> 
+                <input type="text" id="searchInput" placeholder="Enter your symptoms...">
+                <button id="searchButton">Search</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="feature-cards-section">
+    <div class="feature-card">
+        <div class="icon-title">
+            <span class="card-icon">🔍</span>
+            <h3>Symptom Checker</h3>
+        </div>
+        <p>Analyze your symptoms and find potential Ayurvedic conditions.</p>
+        <a href="symptoms.html" class="action-link">Start Checking →</a>
+    </div>
+
+    <div class="feature-card">
+        <div class="icon-title">
+            <span class="card-icon"> stethoscope </span>
+            <h3>Ayurvedic Doctors</h3>
+        </div>
+        <p>Find experienced Ayurvedic practitioners to guide your health journey.</p>
+        <a href="doctors.html" class="action-link">Find a Doctor →</a>
+    </div>
+
+    <div class="feature-card">
+        <div class="icon-title">
+            <span class="card-icon"> open book </span>
+            <h3>Wellness Blogs</h3>
+        </div>
+        <p>Read articles on Ayurvedic lifestyle, diet, and remedies.</p>
+        <a href="blog.html" class="action-link">Read Blogs →</a>
+    </div>
+</div>
+
+
+    <footer>
+        <p>© 2025 AyurSphere. All rights reserved.</p>
+        <p class="disclaimer">This site is for informational purposes only and does not provide medical advice.</p>
+    </footer>
+<script>
+document.getElementById("searchButton").addEventListener("click", function() {
+    const symptom = document.getElementById("searchInput").value.trim();
+
+    if(symptom === "") {
+        alert("Please enter a symptom to search!");
+        return;
+    }
+
+    // Encode the symptom to safely include in URL
+    const encodedSymptom = encodeURIComponent(symptom);
+
+    // Redirect to symptoms.html with query parameter
+    window.location.href = `symptoms.html?symptom=${encodedSymptom}`;
+});
+
+document.getElementById("searchInput").addEventListener("keypress", function(e) {
+    if(e.key === "Enter") {
+        document.getElementById("searchButton").click();
+    }
+});
+</script>
+
+</body>
+</html>
+
+

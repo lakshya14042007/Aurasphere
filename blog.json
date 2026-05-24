@@ -1,0 +1,452 @@
+[
+  {
+    "id": 3,
+    "title": "Understanding Your Dosha: Vata, Pitta, and Kapha",
+    "category": "Basic Ayurveda",
+    "author": "Dr. Raghav Menon",
+    "date": "2025-02-18",
+    "content": "Janiye ki aapka dominant Dosha kaun sa hai aur use balance kaise karein.",
+    "image": "dosha_types.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Natural Cures for Insomnia (Anidra) in Ayurveda",
+    "category": "Mental Health",
+    "author": "Dr. Sunita Goswami",
+    "date": "2025-03-05",
+    "content": "Vata shant karne aur acchi neend paane ke liye Shirodhara aur herbal remedies.",
+    "image": "insomnia_cure.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Abhyanga: The Art of Ayurvedic Self-Massage",
+    "category": "Daily Routine (Dinacharya)",
+    "author": "AyurSphere Team",
+    "date": "2025-03-22",
+    "content": "Roz tel (oil) se maalish karne ke adbhut fayde, khaaskar Vata Dosha ke liye.",
+    "image": "abhyanga_massage.jpg"
+  },
+  {
+    "id": 6,
+    "title": "How to Use Triphala for Digestive Wellness",
+    "category": "Herbal Remedies",
+    "author": "Dr. Aparna Singh",
+    "date": "2025-04-10",
+    "content": "Triphala, teen phal (fruits) ka mix, digestion aur detox ke liye kaisa use karein.",
+    "image": "triphala_benefits.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Managing High Blood Pressure Ayurvedically",
+    "category": "Cardiology",
+    "author": "Dr. Maya Swaminathan",
+    "date": "2025-04-28",
+    "content": "Rakta Gata Vata ko control karne ke liye Arjuna aur lifestyle changes.",
+    "image": "blood_pressure_control.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Ayurvedic Solutions for Hair Fall (Khalitya)",
+    "category": "Beauty & Wellness",
+    "author": "Dr. Gautam Hegde",
+    "date": "2025-05-15",
+    "content": "Pitta balance karein aur Bhringraj aur Amla ka istemaal karein majboot baalon ke liye.",
+    "image": "hairfall_remedy.jpg"
+  },
+  {
+    "id": 9,
+    "title": "The Importance of Agni (Digestive Fire)",
+    "category": "Digestive Health",
+    "author": "Dr. Geeta Pillai",
+    "date": "2025-06-01",
+    "content": "Agni ko tez aur healthy rakhne ke tarike, jisse Ama (toxins) na bane.",
+    "image": "agni_fire.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Natural Relief for Joint Pain (Sandhivata)",
+    "category": "Musculoskeletal",
+    "author": "Dr. Vikas Deshmukh",
+    "date": "2025-06-18",
+    "content": "Ama aur Vata ko hataane ke liye Guggul aur warm oil massage.",
+    "image": "joint_pain_relief.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Ayurvedic Diet Tips for PCOD Management",
+    "category": "Women's Health",
+    "author": "Dr. Neha Kapoor",
+    "date": "2025-07-05",
+    "content": "Kapha aur Meda Dhatu ko balance karne ke liye diet aur Cinnamon ka use.",
+    "image": "pcod_diet.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Panchakarma: Deep Detoxification Explained",
+    "category": "Panchakarma",
+    "author": "Dr. Ritu Bhardwaj",
+    "date": "2025-07-20",
+    "content": "Shodhana (cleansing) therapies jaise Vamana, Virechana aur Basti ki jaankari.",
+    "image": "panchakarma_process.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Boost Your Ojas: The Essence of Vitality",
+    "category": "Rasayana (Rejuvenation)",
+    "author": "Dr. Lakshmi S.",
+    "date": "2025-08-08",
+    "content": "Ojas kya hai aur Chyawanprash jaise rasayanas isse kaise badhate hain.",
+    "image": "ojas_vitality.jpg"
+  },
+  {
+    "id": 14,
+    "title": "A Guide to Neti and Nasya for Respiratory Health",
+    "category": "Daily Routine (Dinacharya)",
+    "author": "Dr. Sanjay Bhatt",
+    "date": "2025-08-25",
+    "content": "Jala Neti aur Nasya (nose oiling) se Sinusitis aur cold ko kaise treat karein.",
+    "image": "neti_nasya.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Natural Remedies for Mouth Ulcers (Mukhapaka)",
+    "category": "Pitta Balance",
+    "author": "Dr. Tanya Reddy",
+    "date": "2025-09-12",
+    "content": "Pitta ki garmi ko kam karne aur ulcers theek karne ke liye Mulethi aur coconut.",
+    "image": "mouth_ulcer_remedy.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Understanding and Treating Sciatica (Gridhrasi)",
+    "category": "Neurology",
+    "author": "Dr. Rohan Mathew",
+    "date": "2025-09-30",
+    "content": "Vata ki wajah se hone waale is dard ko Mahanarayana Taila massage se theek karein.",
+    "image": "sciatica_treatment.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Healthy Aging: Ayurvedic Tips for Geriatrics",
+    "category": "Geriatrics",
+    "author": "Dr. Rajesh Dubey",
+    "date": "2025-10-18",
+    "content": "Vata ko control mein rakhna aur Dhatu kshaya rokne ke liye Rasayana therapy.",
+    "image": "healthy_aging.jpg"
+  },
+  {
+    "id": 18,
+    "title": "The Role of Turmeric (Haldi) in Ayurveda",
+    "category": "Herbal Remedies",
+    "author": "AyurSphere Team",
+    "date": "2025-11-05",
+    "content": "Powerful anti-inflammatory aur immunity booster Haldi ke fayde.",
+    "image": "turmeric_benefits.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Ayurvedic Approach to Anxiety and Stress",
+    "category": "Mental Health",
+    "author": "Dr. Arjun Nair",
+    "date": "2025-11-23",
+    "content": "Vata ko shaant karne ke liye Ashwagandha, Brahmi aur Pranayama.",
+    "image": "stress_anxiety_relief.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Natural Management of Diabetes (Madhumeha)",
+    "category": "Metabolic Disorders",
+    "author": "Dr. Aparna Singh",
+    "date": "2025-12-10",
+    "content": "Kapha ko control karein, Karela juice aur exercise ko apnayein.",
+    "image": "diabetes_management.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Skin Detox: Treating Psoriasis with Ayurveda",
+    "category": "Dermatology",
+    "author": "Dr. Namita Kapoor",
+    "date": "2025-12-28",
+    "content": "Rakta aur Pitta shuddhi ke liye Manjistha aur Virechana ka role.",
+    "image": "psoriasis_treatment.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Seasonal Routine (Ritucharya) for Winter",
+    "category": "Basic Ayurveda",
+    "author": "Dr. Kamal Prakash",
+    "date": "2026-01-14",
+    "content": "Sheet Ritu mein Kapha aur Vata balance karne ke liye diet aur routine.",
+    "image": "winter_routine.jpg"
+  },
+  {
+    "id": 23,
+    "title": "The Secret to Strong Bones (Asthi Dhatu)",
+    "category": "Musculoskeletal",
+    "author": "Dr. Rohit Verma",
+    "date": "2026-02-01",
+    "content": "Vata ke effect ko kam karne ke liye doodh, til (sesame) aur Asthi Shrinkhala.",
+    "image": "bone_health.jpg"
+  },
+  {
+    "id": 24,
+    "title": "Ayurvedic Treatment for Jaundice (Kamala)",
+    "category": "Liver Health",
+    "author": "Dr. Arjun Reddy",
+    "date": "2026-02-18",
+    "content": "Pitta ko shaant karne aur liver ko support karne ke liye Bhumi Amla.",
+    "image": "jaundice_remedy.jpg"
+  },
+  {
+    "id": 25,
+    "title": "Boosting Male Reproductive Health (Vajikarana)",
+    "category": "Sexual Health",
+    "author": "Dr. Charan Singh",
+    "date": "2026-03-07",
+    "content": "Shukra Dhatu ko mazboot karne ke liye Ashwagandha aur Kapikachhu.",
+    "image": "male_health_herbs.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Managing High Cholesterol Ayurvedically",
+    "category": "Metabolic Disorders",
+    "author": "Dr. Mini George",
+    "date": "2026-03-24",
+    "content": "Meda Dhatu ko regulate karein aur lahasun (garlic) aur Arjun ki chaal ka istemaal karein.",
+    "image": "cholesterol_management.jpg"
+  },
+  {
+    "id": 27,
+    "title": "Ayurvedic Approach to Migraine Headaches",
+    "category": "Neurology",
+    "author": "Dr. Rohan Mathew",
+    "date": "2026-04-10",
+    "content": "Pitta aur Vata se hone wale Ardhavabhedaka mein Nasya aur Shirodhara ka fayda.",
+    "image": "migraine_relief.jpg"
+  },
+  {
+    "id": 28,
+    "title": "Simple Detox Methods at Home (Before Panchakarma)",
+    "category": "Panchakarma",
+    "author": "Dr. Kavita Bansal",
+    "date": "2026-04-27",
+    "content": "Ama ko kam karne ke liye warm water, fasting aur light diet.",
+    "image": "home_detox.jpg"
+  },
+  {
+    "id": 29,
+    "title": "Preventing and Treating Common Cold (Pratishyaya)",
+    "category": "Respiratory Health",
+    "author": "Dr. Mukesh Gupta",
+    "date": "2026-05-15",
+    "content": "Kapha balance karein aur Tulsi, Adrak (ginger) aur steam inhalation se aaram payein.",
+    "image": "cold_relief.jpg"
+  },
+  {
+    "id": 30,
+    "title": "Ayurveda for Healthy Vision and Eye Care",
+    "category": "Eye & ENT",
+    "author": "Dr. Sudhir Yadav",
+    "date": "2026-06-02",
+    "content": "Alochaka Pitta ko balance karne ke liye Triphala wash aur eye exercises.",
+    "image": "eye_care_tips.jpg"
+  },
+  {
+    "id": 31,
+    "title": "The Power of Guduchi (Giloy) for Immunity",
+    "category": "Herbal Remedies",
+    "author": "Dr. P. Venkatesh",
+    "date": "2026-06-20",
+    "content": "Giloy ke adbhut immune-modulatory aur anti-pyretic (fever reducing) gun.",
+    "image": "giloy_benefits.jpg"
+  },
+  {
+    "id": 32,
+    "title": "Understanding Your Bowel Habits: A Vata Perspective",
+    "category": "Digestive Health",
+    "author": "Dr. Divya Iyer",
+    "date": "2026-07-08",
+    "content": "Vata ke karan hone waali constipation aur uske gharelu upchaar.",
+    "image": "vata_constipation.jpg"
+  },
+  {
+    "id": 33,
+    "title": "Ayurvedic Tips for Sore Throat (Gala Shotha)",
+    "category": "Respiratory Health",
+    "author": "Dr. Farah Mirza",
+    "date": "2026-07-25",
+    "content": "Haldi doodh aur namak ke garam paani ke gargle se Pitta-Kapha shant karein.",
+    "image": "sore_throat_remedy.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Managing Piles and Fissures with Kshara Sutra",
+    "category": "Surgery (Shalya)",
+    "author": "Dr. Vishwas Rao",
+    "date": "2026-08-12",
+    "content": "Piles aur Fissures ke liye modern Ayurvedic (para-surgical) treatment Kshara Sutra.",
+    "image": "kshara_sutra_procedure.jpg"
+  },
+  {
+    "id": 35,
+    "title": "The Benefits of Yoga and Pranayama in Ayurveda",
+    "category": "Mind-Body Balance",
+    "author": "Dr. Sheetal Verma",
+    "date": "2026-08-30",
+    "content": "Yoga aur breathing exercises se Doshas aur Manas ko kaise balance karein.",
+    "image": "yoga_pranayama.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Ayurvedic Care for Pregnant Women (Garbhini Paricharya)",
+    "category": "Women's Health",
+    "author": "Dr. Priya Kaur",
+    "date": "2026-09-17",
+    "content": "Pregnancy ke har mahine mein sahi diet aur routine ki jaankari.",
+    "image": "pregnancy_care.jpg"
+  },
+  {
+    "id": 37,
+    "title": "Understanding Ama: The Root Cause of Disease",
+    "category": "Basic Ayurveda",
+    "author": "AyurSphere Team",
+    "date": "2026-10-05",
+    "content": "Ama kya hai aur isse bachne ke liye Agni ko kaise strong rakhe.",
+    "image": "ama_toxins.jpg"
+  },
+  {
+    "id": 38,
+    "title": "Fighting Skin Rashes and Allergies Naturally",
+    "category": "Dermatology",
+    "author": "Dr. Aditi Saxena",
+    "date": "2026-10-22",
+    "content": "Pitta aur Rakta shuddhi ke liye Neem, Manjistha aur blood purification.",
+    "image": "skin_allergy_remedy.jpg"
+  },
+  {
+    "id": 39,
+    "title": "Kidney Stone Management with Ayurveda",
+    "category": "Urinary Health",
+    "author": "Dr. Himanshu Jain",
+    "date": "2026-11-09",
+    "content": "Mutrashmari ko nikaalne aur naye stones rokne ke liye Gokshura aur Pashanabheda.",
+    "image": "kidney_stone_ayurveda.jpg"
+  },
+  {
+    "id": 40,
+    "title": "The Healing Power of Ghee (Ghrita) in Ayurveda",
+    "category": "Diet & Nutrition",
+    "author": "Dr. Kamal Prakash",
+    "date": "2026-11-27",
+    "content": "Ghee ke fayde: Agni ko tez karna, Vata balance karna, aur memory improve karna.",
+    "image": "ghee_benefits.jpg"
+  },
+  {
+    "id": 41,
+    "title": "Ayurvedic Approach to Thyroid Imbalance",
+    "category": "Metabolic Disorders",
+    "author": "Dr. Pranav Kale",
+    "date": "2026-12-15",
+    "content": "Galaganda mein Kanchanar Guggul aur Kapha ko control karne ke tips.",
+    "image": "thyroid_ayurveda.jpg"
+  },
+  {
+    "id": 42,
+    "title": "Dealing with Tinnitus (Karna Nada) Naturally",
+    "category": "Eye & ENT",
+    "author": "Dr. Farah Mirza",
+    "date": "2027-01-01",
+    "content": "Karna Poorana (ear oiling) se Vata ko shaant karein aur ringing noise kam karein.",
+    "image": "tinnitus_treatment.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Boost Immunity with Chyawanprash: A Complete Guide",
+    "category": "Rasayana (Rejuvenation)",
+    "author": "Dr. Lakshmi S.",
+    "date": "2027-01-18",
+    "content": "Chyawanprash ke ingredients aur isko sahi tarike se lene ka tareeka.",
+    "image": "chyawanprash_guide.jpg"
+  },
+  {
+    "id": 44,
+    "title": "Ayurvedic Perspective on Depression (Vishada)",
+    "category": "Mental Health",
+    "author": "Dr. Simran Puri",
+    "date": "2027-02-05",
+    "content": "Vata aur tamas ko kam karne ke liye dinacharya aur Brahmi Ghrita.",
+    "image": "depression_support.jpg"
+  },
+  {
+    "id": 45,
+    "title": "Treating Leucorrhea (Shweta Pradara) Naturally",
+    "category": "Women's Health",
+    "author": "Dr. Suman Devi",
+    "date": "2027-02-22",
+    "content": "Kapha balance karein aur Lodhra aur Shatavari ka istemaal karein.",
+    "image": "leucorrhea_remedy.jpg"
+  },
+  {
+    "id": 46,
+    "title": "The Power of Herbs for Liver Health",
+    "category": "Liver Health",
+    "author": "Dr. Arjun Reddy",
+    "date": "2027-03-10",
+    "content": "Pitta ko regulate karne aur liver ko strong banane ke liye Punarnava aur Bhumi Amla.",
+    "image": "liver_health_herbs.jpg"
+  },
+  {
+    "id": 47,
+    "title": "Vata Imbalance: Symptoms and Treatment",
+    "category": "Basic Ayurveda",
+    "author": "Dr. Joseph Varghese",
+    "date": "2027-03-27",
+    "content": "Vata dosha ke lakshan aur usko oil, warm food, aur routine se kaise shaant karein.",
+    "image": "vata_imbalance_symptoms.jpg"
+  },
+  {
+    "id": 48,
+    "title": "Ayurvedic Ways to Manage Arthritis Pain",
+    "category": "Musculoskeletal",
+    "author": "Dr. Hemant Joshi",
+    "date": "2027-04-14",
+    "content": "Sandhivata mein Ama aur Vata ka role aur uske liye Guggul ka upyog.",
+    "image": "arthritis_pain_relief.jpg"
+  },
+  {
+    "id": 49,
+    "title": "The Secrets of Ayurvedic Detox (Virechana)",
+    "category": "Panchakarma",
+    "author": "Dr. Fatima Ali",
+    "date": "2027-05-01",
+    "content": "Pitta ko nikaalne aur chronic diseases theek karne ke liye Virechana therapy.",
+    "image": "virechana_detox.jpg"
+  },
+  {
+    "id": 50,
+    "title": "Preventing and Healing Wounds (Vrana) Ayurvedically",
+    "category": "Surgery (Shalya)",
+    "author": "Dr. Chetan Rao",
+    "date": "2027-05-18",
+    "content": "Jatyadi Taila aur Neem ka istemaal wounds aur ulcers ko jaldi theek karne ke liye.",
+    "image": "wound_healing_ayurveda.jpg"
+  },
+  {
+    "id": 51,
+    "title": "Seasonal Routine (Ritucharya) for Summer Heat",
+    "category": "Basic Ayurveda",
+    "author": "Dr. Bhaskar Rao",
+    "date": "2027-06-05",
+    "content": "Grishma Ritu mein Pitta ko shant rakhne ke liye diet, rose water, aur light activities.",
+    "image": "summer_routine.jpg"
+  },
+  {
+    "id": 52,
+    "title": "Ayurvedic Tips for Managing Vertigo (Bhrama)",
+    "category": "Neurology",
+    "author": "Dr. Rajendra Negi",
+    "date": "2027-06-22",
+    "content": "Vata balance karein aur Brahmi Ghee se dizziness ko control karein.",
+    "image": "vertigo_remedy.jpg"
+  }
+]

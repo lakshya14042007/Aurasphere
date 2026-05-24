@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyurSphere – Doctors</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f4f8f4;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            padding: 15px 50px;
+            background: #fff;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #386738;
+            margin-right: 50px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            padding: 5px 15px;
+        }
+
+        nav ul li a:hover,
+        .active {
+            color: #386738 !important;
+            font-weight: 500;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 36px;
+            font-weight: 700;
+            color: #386738;
+        }
+
+        /* Search + Filter */
+        .filters {
+            max-width: 900px;
+            margin: 30px auto;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .filters input,
+        .filters select {
+            padding: 12px 15px;
+            font-size: 16px;
+            border: 1px solid #cfe0cf;
+            border-radius: 8px;
+            width: 45%;
+        }
+
+        /* Doctors Grid */
+        .doctor-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .doctor-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid #e6f0e6;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            transition: 0.2s;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+        }
+
+        .doctor-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .doctor-card h3 {
+            margin: 10px 0 5px;
+            color: #386738;
+            font-size: 22px;
+        }
+
+        .doctor-card p {
+            margin: 5px 0;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .treats {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background: #f4f8f4;
+            text-align: center;
+            color: #777;
+        }
+
+        .book-btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px 0;
+    background: #386738;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Grow Effect */
+.book-btn:hover {
+    transform: scale(1.05);
+    background: #2e532d;
+}
+
+/* Ripple Effect */
+.book-btn:active::after {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: rgba(255,255,255,0.3);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    animation: ripple 0.4s linear;
+}
+
+@keyframes ripple {
+    from { transform: translate(-50%, -50%) scale(0); }
+    to   { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌿 AyurSphere</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="symptoms.html">Symptoms</a></li>
+            <li><a class="active" href="#">Doctors</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="quiz.html">dosha quiz</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1 class="page-title">Ayurvedic Doctors</h1>
+
+<!-- Filters -->
+<div class="filters">
+    <input type="text" id="searchInput" placeholder="Search doctor…">
+    <select id="specializationFilter">
+        <option value="">All Specializations</option>
+    </select>
+    <select id="treatsFilter">
+        <option value="">All Conditions</option>
+    </select>
+</div>
+
+<!-- Doctors Grid -->
+<div class="doctor-container" id="doctor-container"></div>
+
+<footer>
+    © 2025 AyurSphere. Informational purposes only.
+</footer>
+
+<script>
+let allDoctors = [];
+
+fetch("doctor.json")
+    .then(res => res.json())
+    .then(data => {
+        allDoctors = data;
+
+        populateFilters(data);
+        displayDoctors(data, true);
+    });
+
+// Populate dynamic filters
+function populateFilters(doctors) {
+    const specFilter = document.getElementById("specializationFilter");
+    const treatsFilter = document.getElementById("treatsFilter");
+
+    // Specializations
+    const specs = [...new Set(doctors.map(d => d.specialization))].sort();
+    specs.forEach(spec => {
+        const option = document.createElement("option");
+        option.value = spec;
+        option.textContent = spec;
+        specFilter.appendChild(option);
+    });
+
+    // Treatable conditions
+    const treats = [...new Set(doctors.flatMap(d => d.treats))].sort();
+    treats.forEach(t => {
+        const option = document.createElement("option");
+        option.value = t;
+        option.textContent = t;
+        treatsFilter.appendChild(option);
+    });
+}
+
+// Display doctor cards
+function displayDoctors(list, initial=false) {
+    const container = document.getElementById("doctor-container");
+    container.innerHTML = "";
+
+    let toDisplay = list;
+    if(initial && list.length > 9) {
+        toDisplay = list.slice(0, 9);
+    }
+
+    toDisplay.forEach(doc => {
+        const card = document.createElement("div");
+        card.className = "doctor-card";
+
+        card.innerHTML = `
+            <img src="${doc.image}" alt="${doc.name}">
+            <h3>${doc.name}</h3>
+            <p><strong>${doc.specialization}</strong></p>
+            <p>Experience: ${doc.experience}</p>
+            <p>Location: ${doc.location}</p>
+            <p>Rating: ⭐ ${doc.rating}</p>
+            <div class="treats"><strong>Treats:</strong> ${doc.treats.join(", ")}</div>
+            <button class="book-btn" onclick="bookNow('${doc.name}')">Book Appointment</button>
+        `;
+
+        container.appendChild(card);
+    });
+}
+
+// Filters
+document.getElementById("searchInput").addEventListener("input", filterDoctors);
+document.getElementById("specializationFilter").addEventListener("change", filterDoctors);
+document.getElementById("treatsFilter").addEventListener("change", filterDoctors);
+
+function filterDoctors() {
+    const text = document.getElementById("searchInput").value.toLowerCase();
+    const specialization = document.getElementById("specializationFilter").value;
+    const treat = document.getElementById("treatsFilter").value;
+
+    const filtered = allDoctors.filter(doc =>
+        (doc.name.toLowerCase().includes(text) ||
+         doc.treats.some(d => d.toLowerCase().includes(text))) &&
+        (specialization === "" || doc.specialization === specialization) &&
+        (treat === "" || doc.treats.includes(treat))
+    );
+
+    displayDoctors(filtered, false);
+}
+
+function bookNow(name) {
+    alert("Appointment booked with " + name + " ✔");
+}
+</script>
+
+</body>
+</html>

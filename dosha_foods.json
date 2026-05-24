@@ -1,0 +1,58 @@
+{
+  "vata": {
+    "good": {
+      "fruits": ["Dates", "Banana", "Mango", "Sweet berries"],
+      "vegetables": ["Sweet potato", "Pumpkin", "Carrots", "Beetroot"],
+      "grains": ["Rice", "Oats", "Wheat"],
+      "dairy": ["Warm milk", "Ghee"],
+      "herbs": ["Ashwagandha", "Licorice", "Ginger (light)"],
+      "drinks": ["Warm soups", "Herbal tea", "Warm water"]
+    },
+    "avoid": {
+      "fruits": ["Dry fruits in excess", "Apples (raw)", "Watermelon"],
+      "vegetables": ["Raw salads", "Cold leafy greens"],
+      "grains": ["Corn", "Millet (dry)"],
+      "dairy": ["Cold milk", "Ice cream"],
+      "herbs": ["Bitter herbs in excess"],
+      "drinks": ["Cold drinks", "Iced beverages"]
+    }
+  },
+
+  "pitta": {
+    "good": {
+      "fruits": ["Coconut", "Melons", "Sweet fruits", "Grapes"],
+      "vegetables": ["Cucumber", "Broccoli", "Green beans", "Leafy greens"],
+      "grains": ["Rice", "Oats", "Barley"],
+      "dairy": ["Milk", "Ghee", "Buttermilk"],
+      "herbs": ["Aloe vera", "Neem (light)", "Shatavari"],
+      "drinks": ["Coconut water", "Cool herbal teas", "Mint drink"]
+    },
+    "avoid": {
+      "fruits": ["Very sour fruits", "Pineapple (excess)"],
+      "vegetables": ["Tomatoes", "Onions", "Chili peppers"],
+      "grains": ["Corn", "Buckwheat"],
+      "dairy": ["Fermented dairy (excess)", "Spicy curd"],
+      "herbs": ["Strong heating herbs"],
+      "drinks": ["Spicy drinks", "Very hot teas"]
+    }
+  },
+
+  "kapha": {
+    "good": {
+      "fruits": ["Apple", "Pear", "Pomegranate"],
+      "vegetables": ["Leafy greens", "Cauliflower", "Peas", "Bottle gourd"],
+      "grains": ["Barley", "Millet", "Quinoa"],
+      "dairy": ["Low-fat milk (warm)", "Light ghee"],
+      "herbs": ["Ginger", "Turmeric", "Cinnamon"],
+      "drinks": ["Ginger tea", "Warm water", "Herbal detox teas"]
+    },
+    "avoid": {
+      "fruits": ["Bananas", "Sweet mangoes", "Grapes"],
+      "vegetables": ["Potatoes", "Sweet potato"],
+      "grains": ["White rice", "Wheat (excess)"],
+      "dairy": ["Heavy dairy", "Cheese", "Cold curd"],
+      "herbs": ["Heavy cooling herbs"],
+      "drinks": ["Cold drinks", "Sugary beverages"]
+    }
+  }
+}

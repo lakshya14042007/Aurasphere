@@ -1,0 +1,1201 @@
+[
+  {
+    "name": "Constipation (Vibandha)",
+    "symptoms": ["hard stools", "infrequent bowel movements", "bloating"],
+    "description": "Vata imbalance leading to dryness and obstruction in the colon.",
+    "remedies": [
+      "Triphala powder at night",
+      "Warm water",
+      "Ghee in diet"
+    ]
+  },
+  {
+    "name": "Indigestion (Ajirna)",
+    "symptoms": ["heaviness after meals", "abdominal pain", "loss of appetite"],
+    "description": "Mandagni (weak digestive fire) affecting proper digestion.",
+    "remedies": [
+      "Ginger-lemon juice",
+      "Fennel (Saunf) after meals",
+      "Avoid overeating"
+    ]
+  },
+  {
+    "name": "Insomnia (Anidra)",
+    "symptoms": ["difficulty falling asleep", "waking up frequently", "feeling unrested"],
+    "description": "Excess Vata in the nervous system causing restlessness.",
+    "remedies": [
+      "Warm oil massage (Shirodhara)",
+      "Warm milk with nutmeg",
+      "Meditation"
+    ]
+  },
+  {
+    "name": "Headache (Shirashoola)",
+    "symptoms": ["throbbing pain in head", "sensitivity to light/sound"],
+    "description": "Vata, Pitta, or Kapha imbalance; commonly Vata (tension) or Pitta (migraine).",
+    "remedies": [
+      "Sandalwood paste application",
+      "Herbal tea (Brahmi)",
+      "Oil pulling"
+    ]
+  },
+  {
+    "name": "Arthritis (Sandhivata)",
+    "symptoms": ["joint pain", "stiffness", "swelling in joints"],
+    "description": "Accumulation of Ama (toxins) in joints combined with Vata vitiation.",
+    "remedies": [
+      "Guggul preparations",
+      "Warm mustard oil massage",
+      "Light exercise"
+    ]
+  },
+  {
+    "name": "Cough (Kasa)",
+    "symptoms": ["throat irritation", "expectoration (mucus)", "hoarseness"],
+    "description": "Kapha/Vata imbalance affecting the respiratory tract.",
+    "remedies": [
+      "Honey and ginger mix",
+      "Licorice (Mulethi) sticks",
+      "Trikatu powder"
+    ]
+  },
+  {
+    "name": "Diarrhea (Atisara)",
+    "symptoms": ["frequent loose stools", "abdominal cramps"],
+    "description": "Pitta imbalance (sometimes Vata) increasing liquid movement in the gut.",
+    "remedies": [
+      "Pomegranate juice",
+      "Buttermilk (Chaas)",
+      "Rice gruel (Khichdi)"
+    ]
+  },
+  {
+    "name": "Piles/Hemorrhoids (Arsha)",
+    "symptoms": ["bleeding during stools", "painful lumps around anus", "itching"],
+    "description": "Vata and Pitta vitiation impacting the anal region and blood vessels.",
+    "remedies": [
+      "Abhayarishta",
+      "Sitz bath with warm water",
+      "High fiber diet"
+    ]
+  },
+  {
+    "name": "Anemia (Pandu)",
+    "symptoms": ["paleness of skin", "fatigue", "shortness of breath"],
+    "description": "Pitta imbalance and weakness of Rakta Dhatu (blood tissue).",
+    "remedies": [
+      "Iron-rich foods (Spinach)",
+      "Punarnava Mandoor",
+      "Dates and Raisins"
+    ]
+  },
+  {
+    "name": "Skin Rashes (Kushta)",
+    "symptoms": ["redness", "itching", "inflamed skin patches"],
+    "description": "Vitiation of Pitta and Rakta Dhatu due to toxins.",
+    "remedies": [
+      "Neem oil application",
+      "Turmeric paste",
+      "Detoxification (Panchakarma)"
+    ]
+  },
+  {
+    "name": "Obesity (Sthaulya)",
+    "symptoms": ["excess body fat", "lethargy", "excessive hunger"],
+    "description": "Kapha imbalance causing accumulation of Meda Dhatu (fat tissue).",
+    "remedies": [
+      "Guggul preparations (Medohar Guggul)",
+      "Active exercise",
+      "Avoid sweet/oily foods"
+    ]
+  },
+  {
+    "name": "Anxiety/Stress (Chinta)",
+    "symptoms": ["restlessness", "racing thoughts", "palpitations"],
+    "description": "Vata imbalance affecting Manas (mind) and nervous system.",
+    "remedies": [
+      "Ashwagandha",
+      "Yoga and Pranayama",
+      "Warm oil head massage"
+    ]
+  },
+  {
+    "name": "High Blood Pressure (Rakta Gata Vata)",
+    "symptoms": ["dizziness", "headache", "short temper"],
+    "description": "Vata and Pitta imbalance affecting the blood circulation.",
+    "remedies": [
+      "Arjuna bark powder",
+      "Sarpagandha",
+      "Salt restriction"
+    ]
+  },
+  {
+    "name": "Sinusitis (Pinasa)",
+    "symptoms": ["facial pain", "nasal congestion", "post-nasal drip"],
+    "description": "Accumulation of Kapha and Ama in the sinus cavities.",
+    "remedies": [
+      "Jala Neti (nasal wash)",
+      "Ginger and black pepper tea",
+      "Avoid cold/dairy foods"
+    ]
+  },
+  {
+    "name": "Menstrual Pain (Kashtartava)",
+    "symptoms": ["cramping in lower abdomen", "backache", "fatigue during period"],
+    "description": "Vata imbalance causing painful downward movement of Apana Vayu.",
+    "remedies": [
+      "Warm compress",
+      "Dashmoola Kwath",
+      "Moderate exercise"
+    ]
+  },
+  {
+    "name": "Hair Fall (Khalitya)",
+    "symptoms": ["excessive shedding", "thinning hair", "bald patches"],
+    "description": "Pitta vitiation in the scalp tissue (Asthi Dhatu).",
+    "remedies": [
+      "Bhringraj oil application",
+      "Amla (Indian Gooseberry) consumption",
+      "Avoid stress"
+    ]
+  },
+  {
+    "name": "Jaundice (Kamala)",
+    "symptoms": ["yellow discoloration of skin/eyes", "dark urine", "fatigue"],
+    "description": "Severe Pitta imbalance affecting the liver (Yakrit) and blood.",
+    "remedies": [
+      "Bhumi Amla (Phyllanthus niruri)",
+      "Sugarcane juice",
+      "Light, non-spicy diet"
+    ]
+  },
+  {
+    "name": "Mouth Ulcers (Mukhapaka)",
+    "symptoms": ["painful sores in mouth", "burning sensation"],
+    "description": "Intense Pitta heat and inflammation.",
+    "remedies": [
+      "Mulethi (Licorice) gargle",
+      "Coconut water",
+      "Avoid hot/spicy foods"
+    ]
+  },
+  {
+    "name": "Fever (Jwara)",
+    "symptoms": ["elevated body temperature", "body ache", "chills"],
+    "description": "Imbalance of Agni (digestive fire) and Ama, impacting all Dhatus.",
+    "remedies": [
+      "Giloy (Guduchi) juice",
+      "Light blankets",
+      "Fasting or light diet"
+    ]
+  },
+  {
+    "name": "Thyroid Dysfunction (Galaganda)",
+    "symptoms": ["weight changes", "lethargy or hyperactivity", "neck swelling"],
+    "description": "Kapha imbalance affecting the neck/throat area.",
+    "remedies": [
+      "Kanchanar Guggul",
+      "Trikatu",
+      "Avoid cold foods"
+    ]
+  },
+  {
+    "name": "Bad Breath (Mukha Durgandh)",
+    "symptoms": ["foul smell from mouth", "coated tongue"],
+    "description": "Ama (toxins) in the digestive system or Kapha in the mouth.",
+    "remedies": [
+      "Fennel seeds chewing",
+      "Tongue scraping",
+      "Oil pulling"
+    ]
+  },
+  {
+    "name": "IBS (Grahani)",
+    "symptoms": ["alternating diarrhea/constipation", "mucus in stools", "cramping"],
+    "description": "Weakened Agni (digestive fire) leading to erratic function of the Grahani (duodenum/small intestine).",
+    "remedies": [
+      "Bilva fruit pulp",
+      "Dietary regulation",
+      "Isabgol (Psyllium husk) as required"
+    ]
+  },
+  {
+    "name": "Eczema/Dermatitis (Vicharchika)",
+    "symptoms": ["dry, scaly, itchy skin patches", "oozing sometimes"],
+    "description": "Chronic Kapha and Pitta vitiation in Rakta and Rasa Dhatus.",
+    "remedies": [
+      "Mahamanjisthadi Kwath",
+      "Shatadhauta Ghritha (Washed Ghee)",
+      "Panchakarma (Vamana/Virechana)"
+    ]
+  },
+  {
+    "name": "Urinary Tract Infection (Mutrakrichhra)",
+    "symptoms": ["burning while passing urine", "frequent urge to urinate", "pain"],
+    "description": "Pitta and Vata imbalance causing irritation and pain in the urinary channel.",
+    "remedies": [
+      "Gokshura",
+      "Coriander water (Dhaniya)",
+      "Increase water intake"
+    ]
+  },
+  {
+    "name": "Vision Problems (Drishti Dosha)",
+    "symptoms": ["blurry vision", "eye strain", "dry eyes"],
+    "description": "Pitta imbalance, specifically Alochaka Pitta, and Vata in the eyes.",
+    "remedies": [
+      "Triphala Ghee/Wash",
+      "Carrots and Vitamin A rich food",
+      "Trataka (gazing practice)"
+    ]
+  },
+  {
+    "name": "Gout (Vatarakta)",
+    "symptoms": ["sudden, severe joint pain (especially big toe)", "redness and swelling"],
+    "description": "Vata and Rakta (blood tissue) imbalance causing accumulation of uric acid-like toxins.",
+    "remedies": [
+      "Giloy (Guduchi)",
+      "Avoid sour foods",
+      "Mild purgation (Virechana)"
+    ]
+  },
+  {
+    "name": "Sexual Dysfunction (Klaibya)",
+    "symptoms": ["loss of libido", "erectile difficulty", "premature ejaculation"],
+    "description": "Vata imbalance causing dryness and depletion of Shukra Dhatu (reproductive tissue).",
+    "remedies": [
+      "Ashwagandha and Shatavari",
+      "Milk and Ghee",
+      "Avoid excessive coitus"
+    ]
+  },
+  {
+    "name": "Memory Loss (Smriti Bhramsha)",
+    "symptoms": ["difficulty recalling information", "poor concentration"],
+    "description": "Vata and Kapha imbalance affecting the Majja Dhatu (nervous tissue) and mind.",
+    "remedies": [
+      "Brahmi and Shankhpushpi",
+      "Almonds and Walnuts",
+      "Meditation"
+    ]
+  },
+  {
+    "name": "Varicose Veins (Sirajagranthi)",
+    "symptoms": ["enlarged, twisted veins", "aching legs", "heavy feeling"],
+    "description": "Vata imbalance causing improper flow in the blood vessels (Siraj).",
+    "remedies": [
+      "Vichitrananda Taila massage",
+      "Avoid standing for long periods",
+      "Arjuna"
+    ]
+  },
+  {
+    "name": "Diabetes (Madhumeha)",
+    "symptoms": ["excessive urination", "excessive thirst", "unexplained weight loss/gain"],
+    "description": "Kapha imbalance leading to excessive sugar in urine, affecting Meda Dhatu.",
+    "remedies": [
+      "Neem and Turmeric",
+      "Karela (Bitter Gourd) juice",
+      "Strict dietary control"
+    ]
+  },
+  {
+    "name": "Dandruff (Darunaka)",
+    "symptoms": ["flaky scalp", "itching", "dry or oily scales"],
+    "description": "Vata and Kapha imbalance causing dryness and oiliness in the scalp.",
+    "remedies": [
+      "Neem/Lemon juice hair rinse",
+      "Curd/Yogurt hair pack",
+      "Mild herbal shampoo"
+    ]
+  },
+  {
+    "name": "Psoriasis (Kitibha)",
+    "symptoms": ["thick, red, scaly patches on skin", "itching"],
+    "description": "Vata and Kapha imbalance with severe vitiation of Rakta and Pitta.",
+    "remedies": [
+      "Patola Katurohinyadi Kwath",
+      "Detoxification (Vamana, Virechana)",
+      "Avoid incompatible foods (Viruddha Ahara)"
+    ]
+  },
+  {
+    "name": "Stomach Worms (Krimi)",
+    "symptoms": ["abdominal discomfort", "itching near anus", "loss of weight"],
+    "description": "Kapha and Ama imbalance creating a favorable environment for parasites.",
+    "remedies": [
+      "Vidanga powder",
+      "Garlic consumption",
+      "Avoid raw/sweet foods"
+    ]
+  },
+  {
+    "name": "Mouth Dryness (Mukhashosha)",
+    "symptoms": ["dry sensation in mouth", "difficulty swallowing", "thirst"],
+    "description": "Vata and Pitta imbalance causing depletion of Kapha (moisture).",
+    "remedies": [
+      "Sipping warm water",
+      "Chewing fennel seeds",
+      "Coconut water"
+    ]
+  },
+  {
+    "name": "Sore Throat (Gala Shotha)",
+    "symptoms": ["pain and scratchiness in throat", "difficulty speaking"],
+    "description": "Pitta and Kapha imbalance causing inflammation and mucus accumulation.",
+    "remedies": [
+      "Warm saltwater gargle",
+      "Turmeric milk",
+      "Sucking on Mulethi"
+    ]
+  },
+  {
+    "name": "Liver Swelling (Yakrit Vriddhi)",
+    "symptoms": ["abdominal swelling (right upper quadrant)", "fatigue", "jaundice"],
+    "description": "Pitta and Kapha accumulation causing enlargement of the liver.",
+    "remedies": [
+      "Arogyavardhini Vati",
+      "Punarnava",
+      "Avoid alcohol/oily foods"
+    ]
+  },
+  {
+    "name": "Asthma (Tamaka Shwasa)",
+    "symptoms": ["difficulty breathing (exhalation)", "wheezing", "tight chest"],
+    "description": "Vitiation of Kapha and Vata causing blockage in respiratory channels.",
+    "remedies": [
+      "Vasa (Malabar Nut)",
+      "Inhalation of Eucalyptus oil",
+      "Avoid cold/damp environments"
+    ]
+  },
+  {
+    "name": "Depression (Vishada)",
+    "symptoms": ["persistent sadness", "loss of interest", "changes in sleep/appetite"],
+    "description": "Vata imbalance impacting Manas and Prana Vayu.",
+    "remedies": [
+      "Brahmi Ghrita",
+      "Counseling and daily routine (Dinacharya)",
+      "Daily exposure to sunlight"
+    ]
+  },
+  {
+    "name": "Edema/Swelling (Shotha)",
+    "symptoms": ["fluid retention", "puffy hands/feet", "skin pitting"],
+    "description": "Kapha imbalance and impaired Rasa (plasma) and Rakta (blood) circulation.",
+    "remedies": [
+      "Punarnava Mandur",
+      "Avoid excessive salt",
+      "Gentle massage"
+    ]
+  },
+  {
+    "name": "Bad Cholesterol (Meda Dushti)",
+    "symptoms": ["no immediate symptoms", "risk of heart disease"],
+    "description": "Kapha imbalance causing obstruction in channels and unhealthy Meda Dhatu.",
+    "remedies": [
+      "Garlic and Ginger",
+      "Arjuna",
+      "Exercise and low-fat diet"
+    ]
+  },
+  {
+    "name": "Sciatica (Gridhrasi)",
+    "symptoms": ["pain radiating from lower back to leg", "numbness", "tingling"],
+    "description": "Vata imbalance compressing the sciatic nerve (Sira).",
+    "remedies": [
+      "Mahamasha Taila massage",
+      "Guggul preparations (Yogaraja Guggul)",
+      "Warm baths"
+    ]
+  },
+  {
+    "name": "Pimples/Acne (Yuvana Pidaka)",
+    "symptoms": ["red bumps on face", "pus formation", "oiliness"],
+    "description": "Pitta and Rakta (blood) vitiation, often linked to weak digestion/toxins.",
+    "remedies": [
+      "Neem and Manjistha",
+      "Sandalwood and Rosewater paste",
+      "Avoid oily/fermented food"
+    ]
+  },
+  {
+    "name": "Vertigo/Dizziness (Bhrama)",
+    "symptoms": ["spinning sensation", "unsteadiness", "nausea"],
+    "description": "Vata imbalance, especially Prana Vayu, affecting head and senses.",
+    "remedies": [
+      "Brahmi Ghee",
+      "Avoid sudden movements",
+      "Rest and hydration"
+    ]
+  },
+  {
+    "name": "Hiccups (Hikka)",
+    "symptoms": ["involuntary spasms of diaphragm", "short, sharp breaths"],
+    "description": "Vata imbalance (specifically Udana Vayu) causing spasm.",
+    "remedies": [
+      "Drinking water slowly",
+      "Cardamom (Elaichi) powder",
+      "Breath holding (briefly)"
+    ]
+  },
+  {
+    "name": "Cataract (Linga Nasha)",
+    "symptoms": ["cloudy vision", "difficulty seeing at night", "halos"],
+    "description": "Vata and Kapha imbalance leading to opacity of the lens.",
+    "remedies": [
+      "Triphala Ghrita internally and externally",
+      "Eye exercises (Netra Vyayama)",
+      "Early medical consultation"
+    ]
+  },
+  {
+    "name": "Parkinson's Disease (Kampa Vata)",
+    "symptoms": ["tremors (shaking)", "stiffness", "slow movement"],
+    "description": "Severe Vata imbalance causing degeneration of nervous tissue (Majja Dhatu).",
+    "remedies": [
+      "Ashwagandha and Kapikachhu (Mucuna pruriens)",
+      "Daily oil massage (Abhyanga)",
+      "Panchakarma (Basti)"
+    ]
+  },
+  {
+    "name": "Gallstones (Ashmari)",
+    "symptoms": ["sudden, severe pain in upper abdomen", "nausea", "vomiting"],
+    "description": "Kapha and Pitta imbalance leading to crystallization in the gall bladder.",
+    "remedies": [
+      "Punarnava",
+      "Kulatha (Horse Gram)",
+      "Avoid excessive fat/oily food"
+    ]
+  },
+  {
+    "name": "Leukoderma/Vitiligo (Shwitra)",
+    "symptoms": ["white patches on skin", "loss of pigmentation"],
+    "description": "Deep Kapha imbalance affecting Rakta and Meda Dhatus, and Bhrajaka Pitta.",
+    "remedies": [
+      "Bakuchi oil application",
+      "Manjistha and Khadira",
+      "Avoid fish and milk taken together"
+    ]
+  },
+  {
+    "name": "Urticaria/Hives (Sheetapitta)",
+    "symptoms": ["itchy, raised, red welts on skin", "burning sensation"],
+    "description": "Pitta and Kapha imbalance, often triggered by cold or improper diet.",
+    "remedies": [
+      "Haridrakhand",
+      "Neem bath",
+      "Avoid cold exposure"
+    ]
+  },
+  {
+    "name": "Tinnitus (Karna Nada)",
+    "symptoms": ["ringing or buzzing in the ears", "hearing loss"],
+    "description": "Vata imbalance, especially Prana Vayu, affecting the ear channels.",
+    "remedies": [
+      "Warm oil drops in ear (Karna Poorana)",
+      "Ashwagandha",
+      "Avoid loud noises"
+    ]
+  },
+  {
+    "name": "Hyperacidity (Urdhwaga Amlapitta)",
+    "symptoms": ["severe heartburn", "nausea", "vomiting of sour bile"],
+    "description": "Aggravated Pitta rising upwards, intense Amlapitta.",
+    "remedies": [
+      "Shatavari",
+      "Cold milk and Ghee",
+      "Avoid fermented foods"
+    ]
+  },
+  {
+    "name": "Anorexia (Aruchi)",
+    "symptoms": ["loss of desire to eat", "lack of taste"],
+    "description": "Vata, Pitta, or Kapha imbalance affecting the Rasa (taste) and Agni.",
+    "remedies": [
+      "Ginger and Rock salt before meals",
+      "Cardamom (Elaichi)",
+      "Light, appetizing foods"
+    ]
+  },
+  {
+    "name": "Kidney Stones (Mutrashmari)",
+    "symptoms": ["severe pain in flank/abdomen", "blood in urine", "vomiting"],
+    "description": "Vata and Kapha imbalance causing crystallization in the urinary tract.",
+    "remedies": [
+      "Pashanabheda",
+      "Gokshura",
+      "High fluid intake"
+    ]
+  },
+  {
+    "name": "Leucorrhea/White Discharge (Shweta Pradara)",
+    "symptoms": ["white/pale discharge from vagina", "weakness", "itching"],
+    "description": "Kapha imbalance and weakness of Rasa Dhatu in the reproductive tract.",
+    "remedies": [
+      "Lodhra",
+      "Shatavari",
+      "Maintain hygiene"
+    ]
+  },
+  {
+    "name": "Fibromyalgia (Mansa Dhatu Gata Vata)",
+    "symptoms": ["widespread muscle pain", "fatigue", "sleep issues"],
+    "description": "Vata imbalance residing deeply in the Mamsa Dhatu (muscle tissue).",
+    "remedies": [
+      "Ashwagandha",
+      "Gentle warm oil massage",
+      "Panchakarma (Snehan, Swedan)"
+    ]
+  },
+  {
+    "name": "Migraine (Ardhavabhedaka)",
+    "symptoms": ["severe, pulsating pain on one side of head", "nausea", "light sensitivity"],
+    "description": "Pitta and Vata imbalance causing intense pain pathways.",
+    "remedies": [
+      "Shatapushpa oil nasya",
+      "Avoid cheese/wine/caffeine",
+      "Rest in a dark room"
+    ]
+  },
+  {
+    "name": "Mouth Ulcer (Mukhapaka)",
+    "symptoms": ["painful, red/white sores in the mouth", "burning"],
+    "description": "Pitta heat and inflammation in the oral cavity.",
+    "remedies": [
+      "Chewing raw coconut",
+      "Gargle with Triphala water",
+      "Avoid spicy and sour food"
+    ]
+  },
+  {
+    "name": "PCOD (Artava Kshaya/Dhatu Dushti)",
+    "symptoms": ["irregular periods", "acne", "excess hair growth", "weight gain"],
+    "description": "Kapha and Meda Dhatu (fat tissue) imbalance, leading to hormonal issues.",
+    "remedies": [
+      "Kanchanar Guggul",
+      "Cinnamon and Turmeric",
+      "Regular exercise and diet control"
+    ]
+  },
+  {
+    "name": "Gingivitis/Bleeding Gums (Danta Roga)",
+    "symptoms": ["swollen, red gums", "bleeding during brushing", "bad breath"],
+    "description": "Pitta and Rakta vitiation in the mouth tissue.",
+    "remedies": [
+      "Triphala gargle",
+      "Oil pulling with sesame oil",
+      "Gentle brushing"
+    ]
+  },
+  {
+    "name": "Gout (Vatarakta)",
+    "symptoms": ["sudden, severe joint pain (especially big toe)", "redness and swelling"],
+    "description": "Vata and Rakta (blood tissue) vitiation causing accumulation of toxins.",
+    "remedies": [
+      "Giloy (Guduchi)",
+      "Avoid sour/fermented foods",
+      "Mild purgation (Virechana)"
+    ]
+  },
+  {
+    "name": "Hearing Loss (Karna Badhirya)",
+    "symptoms": ["reduced ability to hear", "muffled sounds"],
+    "description": "Vata imbalance causing dryness and stiffness in the ear structure.",
+    "remedies": [
+      "Warm oil ear drops (Karna Poorana)",
+      "Avoid loud noises",
+      "Brahmi"
+    ]
+  },
+  {
+    "name": "Loss of Smell/Taste (Ghrana Nasha/Rasa Nasha)",
+    "symptoms": ["inability to smell or taste", "often post-cold/infection"],
+    "description": "Kapha or Vata obstruction in the sensory channels.",
+    "remedies": [
+      "Nasya (medicated oil in nose)",
+      "Trikatu powder",
+      "Steam inhalation"
+    ]
+  },
+  {
+    "name": "Urinary Calculi/Stones (Ashmari)",
+    "symptoms": ["pain in lower abdomen/back", "blood in urine", "frequent urination"],
+    "description": "Kapha and Vata imbalance forming stones from crystallized urine components.",
+    "remedies": [
+      "Punarnava",
+      "Gokshura",
+      "Increase water and coconut water intake"
+    ]
+  },
+  {
+    "name": "Fissure-in-Ano (Parikartika)",
+    "symptoms": ["sharp, cutting pain during bowel movement", "bleeding"],
+    "description": "Vata imbalance causing dryness and tearing in the anal lining.",
+    "remedies": [
+      "Triphala powder at night",
+      "Sitz bath",
+      "Jatyadi Taila local application"
+    ]
+  },
+  {
+    "name": "Hepatitis (Yakrit Shotha)",
+    "symptoms": ["jaundice", "fatigue", "dark urine", "nausea"],
+    "description": "Severe Pitta and Rakta Dhatu vitiation leading to liver inflammation.",
+    "remedies": [
+      "Bhumi Amla",
+      "Punarnava",
+      "Complete rest and light diet"
+    ]
+  },
+  {
+    "name": "Hypothyroidism (Galaganda - Kapha predominance)",
+    "symptoms": ["weight gain", "cold intolerance", "fatigue", "dry skin"],
+    "description": "Kapha and Ama imbalance suppressing metabolic fire (Agni).",
+    "remedies": [
+      "Kanchanar Guggul",
+      "Trikatu",
+      "Avoid cold/raw foods"
+    ]
+  },
+  {
+    "name": "Hyperthyroidism (Galaganda - Pitta/Vata predominance)",
+    "symptoms": ["weight loss", "heat intolerance", "palpitations", "anxiety"],
+    "description": "Pitta and Vata imbalance over-stimulating metabolism.",
+    "remedies": [
+      "Shatavari",
+      "Brahmi",
+      "Avoid caffeine/stimulants"
+    ]
+  },
+  {
+    "name": "Sinusitis (Pinasa)",
+    "symptoms": ["facial pain/pressure", "thick nasal discharge", "post-nasal drip"],
+    "description": "Kapha and Ama accumulation and stagnation in the sinus cavities.",
+    "remedies": [
+      "Jala Neti",
+      "Trikatu powder with honey",
+      "Avoid dairy/sweet/cold foods"
+    ]
+  },
+  {
+    "name": "Hirsutism (excessive hair)",
+    "symptoms": ["excess terminal hair growth in women (face/chest/back)"],
+    "description": "Hormonal imbalance often linked to Kapha/Meda Dhatu imbalance (PCOD related).",
+    "remedies": [
+      "Chandana (sandalwood) paste application",
+      "Spearmint tea",
+      "Manage underlying PCOD"
+    ]
+  },
+  {
+    "name": "Premature Graying (Palitya)",
+    "symptoms": ["hair turning gray at a young age"],
+    "description": "Pitta imbalance (Usna - heat) affecting the hair root pigment.",
+    "remedies": [
+      "Amla (Indian Gooseberry) powder/oil",
+      "Bhringraj oil",
+      "Reduce stress and excess heat"
+    ]
+  },
+  {
+    "name": "Irregular Periods (Anartava)",
+    "symptoms": ["periods occurring too early, too late, or skipped"],
+    "description": "Vata or Kapha imbalance affecting the Artava Vaha Srotas (menstrual channel).",
+    "remedies": [
+      "Shatavari Ghee",
+      "Ashwagandha",
+      "Sesame seeds (Til) consumption"
+    ]
+  },
+  {
+    "name": "Chronic Fatigue Syndrome (Klaibya/Kshaya)",
+    "symptoms": ["extreme fatigue not relieved by rest", "muscle/joint pain", "sleep issues"],
+    "description": "Severe Vata imbalance and depletion (Kshaya) of Dhatus and Ojas.",
+    "remedies": [
+      "Chyawanprash",
+      "Restoration (Brumhana) therapy with Ashwagandha",
+      "Avoid over-exertion"
+    ]
+  },
+  {
+    "name": "Restless Legs Syndrome (Vata Pitta Dosha)",
+    "symptoms": ["uncontrollable urge to move legs", "unpleasant sensations in legs"],
+    "description": "Vata imbalance causing instability in the nervous system.",
+    "remedies": [
+      "Warm oil leg massage (Mahanarayana Taila)",
+      "Magnesium-rich diet",
+      "Relaxation techniques"
+    ]
+  },
+  {
+    "name": "Peptic Ulcer (Parinamasoola)",
+    "symptoms": ["burning pain in upper abdomen, often worse when stomach is empty", "nausea"],
+    "description": "Aggravated Pitta burning the stomach/duodenal lining.",
+    "remedies": [
+      "Yashtimadhu (Licorice) powder",
+      "Shatavari Ghee",
+      "Small, frequent meals"
+    ]
+  },
+  {
+    "name": "Spondylitis (Manyastambha)",
+    "symptoms": ["neck pain", "stiffness", "limited movement of the neck"],
+    "description": "Vata imbalance residing in the neck joints and muscles.",
+    "remedies": [
+      "Guggul preparations (Mahayogaraja Guggul)",
+      "Gentle neck exercises",
+      "Hot fermentation (Swedana)"
+    ]
+  },
+  {
+    "name": "Warts (Charmakeela)",
+    "symptoms": ["small, rough, grainy skin growths", "can be painful"],
+    "description": "Kapha and Vata imbalance causing localized, hard overgrowth of tissue.",
+    "remedies": [
+      "Castor oil application",
+      "Garlic paste (caution on sensitive skin)",
+      "Immunoboosters (Giloy)"
+    ]
+  },
+  {
+    "name": "Psoriasis (Kitibha)",
+    "symptoms": ["thick, red, scaly patches on skin", "itching"],
+    "description": "Chronic Vata and Kapha vitiation with Pitta involvement in Rakta and Rasa Dhatus.",
+    "remedies": [
+      "Manjistha and Neem",
+      "Virechana (Purgation)",
+      "Avoid exposure to extreme cold/heat"
+    ]
+  },
+  {
+    "name": "Cervical Spondylosis (Greeva Vedana)",
+    "symptoms": ["neck stiffness and pain", "headache", "arm numbness/tingling"],
+    "description": "Vata imbalance leading to dryness and degeneration of cervical spine.",
+    "remedies": [
+      "Ksheerabala Taila Nasya",
+      "Panchakarma (Basti/Greeva Basti)",
+      "Avoid sudden neck movements"
+    ]
+  },
+  {
+    "name": "Anal Fistula (Bhagandara)",
+    "symptoms": ["pain, swelling, and discharge near the anus", "fever"],
+    "description": "Pitta and Kapha imbalance forming an abscess that develops into a tract.",
+    "remedies": [
+      "Kshara Sutra Therapy (specialized treatment)",
+      "Triphala Guggul",
+      "Maintain soft stools"
+    ]
+  },
+  {
+    "name": "Polydipsia (Trishna)",
+    "symptoms": ["excessive thirst", "drinking large amounts of water"],
+    "description": "Pitta imbalance causing dryness and heat (Daha) in the body.",
+    "remedies": [
+      "Coriander (Dhaniya) water",
+      "Coconut water",
+      "Avoid excessive salt and spice"
+    ]
+  },
+  {
+    "name": "Hemorrhoids (Arsha)",
+    "symptoms": ["painful or painless lumps near anus", "bleeding during defecation"],
+    "description": "Vata and Pitta vitiation impacting the anal region and blood vessels.",
+    "remedies": [
+      "Abhayarishta",
+      "Triphala powder",
+      "High fiber diet and sufficient water"
+    ]
+  },
+  {
+    "name": "Fungal Infection (Dadru)",
+    "symptoms": ["red, itchy, ring-shaped patches on skin", "scaling"],
+    "description": "Kapha and Pitta imbalance causing infection and accumulation of toxins.",
+    "remedies": [
+      "Neem and Turmeric paste",
+      "Gandhak Rasayan",
+      "Keep affected area dry"
+    ]
+  },
+  {
+    "name": "Irritable Bowel Syndrome (Grahani Dosha)",
+    "symptoms": ["alternating constipation and diarrhea", "mucus in stool", "cramping"],
+    "description": "Weakened Agni leading to erratic function of the Grahani (small intestine).",
+    "remedies": [
+      "Chitrakadi Vati",
+      "Buttermilk (Chaas)",
+      "Avoid incompatible foods"
+    ]
+  },
+  {
+    "name": "Tonsillitis (Tundikeri)",
+    "symptoms": ["swollen, red tonsils", "sore throat", "difficulty swallowing"],
+    "description": "Kapha and Pitta imbalance causing inflammation in the throat.",
+    "remedies": [
+      "Gargle with warm Triphala water",
+      "Turmeric and black pepper powder with honey",
+      "Avoid cold food/drinks"
+    ]
+  },
+  {
+    "name": "Alopecia Areata (Indralupta)",
+    "symptoms": ["sudden, localized, non-scarring hair loss (patchy baldness)"],
+    "description": "Pitta and Vata imbalance at the hair root, often autoimmune related.",
+    "remedies": [
+      "Bhringraj oil massage",
+      "Mustard oil and Camphor application",
+      "Stress reduction"
+    ]
+  },
+  {
+    "name": "Loss of Appetite (Aruchi)",
+    "symptoms": ["no desire to eat", "feeling full quickly"],
+    "description": "Vata or Kapha covering the Agni (digestive fire).",
+    "remedies": [
+      "Ginger and Lemon juice",
+      "Pomegranate (Anar) seeds",
+      "Pippali (long pepper)"
+    ]
+  },
+  {
+    "name": "Anxiety Disorder (Chinta Roga)",
+    "symptoms": ["excessive worry", "fear", "restlessness", "physical tension"],
+    "description": "Vata imbalance causing hyper-activity in the nervous system.",
+    "remedies": [
+      "Brahmi and Ashwagandha",
+      "Abhyanga (oil massage)",
+      "Regular meditation"
+    ]
+  },
+  {
+    "name": "Conjunctivitis (Netra Raga)",
+    "symptoms": ["redness and irritation of the eyes", "watery or sticky discharge"],
+    "description": "Pitta (infection) or Kapha (allergic) imbalance in the eyes.",
+    "remedies": [
+      "Triphala water eye wash (cold)",
+      "Rose water drops",
+      "Avoid bright light"
+    ]
+  },
+  {
+    "name": "Chronic Kidney Disease (Vrikka Dushti)",
+    "symptoms": ["fatigue", "swelling (edema)", "changes in urination"],
+    "description": "Imbalance of all three Doshas (Tridoshaja) affecting the kidney tissues.",
+    "remedies": [
+      "Punarnava and Gokshura",
+      "Strict dietary management (low protein, low potassium)",
+      "Early medical intervention"
+    ]
+  },
+  {
+    "name": "Osteoporosis (Asthi Kshaya)",
+    "symptoms": ["fragile bones", "risk of fractures", "back pain"],
+    "description": "Vata imbalance leading to depletion (Kshaya) of Asthi Dhatu (bone tissue).",
+    "remedies": [
+      "Asthi Shrinkhala (Cissus quadrangularis)",
+      "Milk and Sesame seeds",
+      "Weight-bearing exercise"
+    ]
+  },
+  {
+    "name": "Epilepsy (Apasmara)",
+    "symptoms": ["sudden, recurrent seizures", "loss of consciousness"],
+    "description": "Vata imbalance causing blockage of channels to the brain.",
+    "remedies": [
+      "Brahmi Ghrita",
+      "Vacha (Acorus calamus)",
+      "Avoid Vata aggravating foods"
+    ]
+  },
+  {
+    "name": "Migraine (Ardhavabhedaka)",
+    "symptoms": ["severe, pulsating pain on one side of the head", "nausea"],
+    "description": "Pitta and Vata imbalance in the head/nervous system.",
+    "remedies": [
+      "Anu Taila Nasya",
+      "Rest in dark, cool place",
+      "Sandalwood paste application on forehead"
+    ]
+  },
+  {
+    "name": "Erectile Dysfunction (Klaibya)",
+    "symptoms": ["difficulty achieving or maintaining an erection"],
+    "description": "Vata imbalance causing dryness and insufficient circulation of Shukra Dhatu.",
+    "remedies": [
+      "Ashwagandha and Kapikachhu",
+      "Milk and Ghee",
+      "Reduce stress"
+    ]
+  },
+  {
+    "name": "Hyperacidity (Urdhwaga Amlapitta)",
+    "symptoms": ["severe heartburn", "sour burps", "regurgitation"],
+    "description": "Aggravated Pitta rising upwards, intense acid reflux.",
+    "remedies": [
+      "Cold milk and Ghee",
+      "Shatavari",
+      "Avoid hot, spicy, and fermented foods"
+    ]
+  },
+  {
+    "name": "Chronic Constipation (Vibandha Chirakala)",
+    "symptoms": ["long-term infrequent, hard stools", "straining", "abdominal discomfort"],
+    "description": "Severe Vata imbalance causing chronic dryness and stagnation in the colon.",
+    "remedies": [
+      "Triphala Guggul",
+      "Warm water and exercise",
+      "Avoid dry, cold foods"
+    ]
+  },
+  {
+    "name": "Low Back Pain (Kati Shoola)",
+    "symptoms": ["pain in the lower back", "stiffness", "difficulty bending"],
+    "description": "Vata imbalance residing in the lumbar spine (Kati).",
+    "remedies": [
+      "Mahanarayana Taila massage",
+      "Guggul preparations",
+      "Kati Basti (oil retention therapy)"
+    ]
+  },
+  {
+    "name": "Jaundice (Kamala)",
+    "symptoms": ["yellow skin/eyes", "dark urine", "fatigue"],
+    "description": "Severe Pitta vitiation impacting the Rakta Dhatu and liver.",
+    "remedies": [
+      "Bhumi Amla",
+      "Sugarcane juice",
+      "Very light, bland diet"
+    ]
+  },
+  {
+    "name": "Psoriasis (Kitibha)",
+    "symptoms": ["thick, red, scaly patches on skin", "itching"],
+    "description": "Vata, Kapha, and Rakta vitiation causing chronic skin inflammation.",
+    "remedies": [
+      "Manjistha and Neem",
+      "Panchakarma (Virechana)",
+      "Strict diet"
+    ]
+  },
+  {
+    "name": "Premature Ejaculation (Shukragata Vata)",
+    "symptoms": ["ejaculation occurs sooner than desired"],
+    "description": "Vata imbalance causing hyper-sensitivity and lack of control.",
+    "remedies": [
+      "Ashwagandha and Bala",
+      "Abhyanga (oil massage)",
+      "Yoga and breathing exercises"
+    ]
+  },
+  {
+    "name": "Gingivitis/Bleeding Gums (Danta Roga)",
+    "symptoms": ["swollen, red gums", "bleeding during brushing", "bad breath"],
+    "description": "Pitta and Rakta vitiation in the mouth tissue.",
+    "remedies": [
+      "Triphala gargle",
+      "Oil pulling with sesame oil",
+      "Gentle brushing"
+    ]
+  },
+  {
+    "name": "Hair Thinning (Khalitya)",
+    "symptoms": ["general reduction in hair volume", "visible scalp"],
+    "description": "Pitta vitiation and Asthi Dhatu (bone/hair) weakness.",
+    "remedies": [
+      "Bhringraj oil",
+      "Amla (Indian Gooseberry)",
+      "Reduce excess heat in body"
+    ]
+  },
+  {
+    "name": "Tonsillitis (Tundikeri)",
+    "symptoms": ["swollen, red tonsils", "sore throat", "difficulty swallowing"],
+    "description": "Kapha and Pitta imbalance causing inflammation in the throat.",
+    "remedies": [
+      "Gargle with warm Triphala water",
+      "Turmeric and black pepper powder with honey",
+      "Avoid cold food/drinks"
+    ]
+  },
+  {
+    "name": "Insomnia (Anidra)",
+    "symptoms": ["difficulty falling asleep", "waking up frequently", "feeling unrested"],
+    "description": "Excess Vata in the nervous system causing restlessness.",
+    "remedies": [
+      "Warm oil massage (Shirodhara)",
+      "Warm milk with nutmeg",
+      "Meditation"
+    ]
+  },
+  {
+    "name": "Common Cold (Pratishyaya)",
+    "symptoms": ["sneezing", "runny nose", "congestion"],
+    "description": "Kapha imbalance causing cold.",
+    "remedies": [
+      "Tulsi tea",
+      "Steam inhalation"
+    ]
+  },
+  {
+    "name": "Constipation (Vibandha)",
+    "symptoms": ["hard stools", "infrequent bowel movements", "bloating"],
+    "description": "Vata imbalance leading to dryness and obstruction in the colon.",
+    "remedies": [
+      "Triphala powder at night",
+      "Warm water",
+      "Ghee in diet"
+    ]
+  },
+  {
+    "name": "Indigestion (Ajirna)",
+    "symptoms": ["heaviness after meals", "abdominal pain", "loss of appetite"],
+    "description": "Mandagni (weak digestive fire) affecting proper digestion.",
+    "remedies": [
+      "Ginger-lemon juice",
+      "Fennel (Saunf) after meals",
+      "Avoid overeating"
+    ]
+  },
+  {
+    "name": "Headache (Shirashoola)",
+    "symptoms": ["throbbing pain in head", "sensitivity to light/sound"],
+    "description": "Vata, Pitta, or Kapha imbalance; commonly Vata (tension) or Pitta (migraine).",
+    "remedies": [
+      "Sandalwood paste application",
+      "Herbal tea (Brahmi)",
+      "Oil pulling"
+    ]
+  },
+  {
+    "name": "Arthritis (Sandhivata)",
+    "symptoms": ["joint pain", "stiffness", "swelling in joints"],
+    "description": "Accumulation of Ama (toxins) in joints combined with Vata vitiation.",
+    "remedies": [
+      "Guggul preparations",
+      "Warm mustard oil massage",
+      "Light exercise"
+    ]
+  },
+  {
+    "name": "Cough (Kasa)",
+    "symptoms": ["throat irritation", "expectoration (mucus)", "hoarseness"],
+    "description": "Kapha/Vata imbalance affecting the respiratory tract.",
+    "remedies": [
+      "Honey and ginger mix",
+      "Licorice (Mulethi) sticks",
+      "Trikatu powder"
+    ]
+  },
+  {
+    "name": "Diarrhea (Atisara)",
+    "symptoms": ["frequent loose stools", "abdominal cramps"],
+    "description": "Pitta imbalance (sometimes Vata) increasing liquid movement in the gut.",
+    "remedies": [
+      "Pomegranate juice",
+      "Buttermilk (Chaas)",
+      "Rice gruel (Khichdi)"
+    ]
+  },
+  {
+    "name": "Anemia (Pandu)",
+    "symptoms": ["paleness of skin", "fatigue", "shortness of breath"],
+    "description": "Pitta imbalance and weakness of Rakta Dhatu (blood tissue).",
+    "remedies": [
+      "Iron-rich foods (Spinach)",
+      "Punarnava Mandoor",
+      "Dates and Raisins"
+    ]
+  },
+  {
+    "name": "Skin Rashes (Kushta)",
+    "symptoms": ["redness", "itching", "inflamed skin patches"],
+    "description": "Vitiation of Pitta and Rakta Dhatu due to toxins.",
+    "remedies": [
+      "Neem oil application",
+      "Turmeric paste",
+      "Detoxification (Panchakarma)"
+    ]
+  },
+  {
+    "name": "Obesity (Sthaulya)",
+    "symptoms": ["excess body fat", "lethargy", "excessive hunger"],
+    "description": "Kapha imbalance causing accumulation of Meda Dhatu (fat tissue).",
+    "remedies": [
+      "Guggul preparations (Medohar Guggul)",
+      "Active exercise",
+      "Avoid sweet/oily foods"
+    ]
+  },
+  {
+    "name": "Anxiety/Stress (Chinta)",
+    "symptoms": ["restlessness", "racing thoughts", "palpitations"],
+    "description": "Vata imbalance affecting Manas (mind) and nervous system.",
+    "remedies": [
+      "Ashwagandha",
+      "Yoga and Pranayama",
+      "Warm oil head massage"
+    ]
+  },
+  {
+    "name": "High Blood Pressure (Rakta Gata Vata)",
+    "symptoms": ["dizziness", "headache", "short temper"],
+    "description": "Vata and Pitta imbalance affecting the blood circulation.",
+    "remedies": [
+      "Arjuna bark powder",
+      "Sarpagandha",
+      "Salt restriction"
+    ]
+  },
+  {
+    "name": "Menstrual Pain (Kashtartava)",
+    "symptoms": ["cramping in lower abdomen", "backache", "fatigue during period"],
+    "description": "Vata imbalance causing painful downward movement of Apana Vayu.",
+    "remedies": [
+      "Warm compress",
+      "Dashmoola Kwath",
+      "Moderate exercise"
+    ]
+  },
+  {
+    "name": "Hair Fall (Khalitya)",
+    "symptoms": ["excessive shedding", "thinning hair", "bald patches"],
+    "description": "Pitta vitiation in the scalp tissue (Asthi Dhatu).",
+    "remedies": [
+      "Bhringraj oil application",
+      "Amla (Indian Gooseberry) consumption",
+      "Avoid stress"
+    ]
+  },
+  {
+    "name": "Mouth Ulcers (Mukhapaka)",
+    "symptoms": ["painful sores in mouth", "burning sensation"],
+    "description": "Intense Pitta heat and inflammation.",
+    "remedies": [
+      "Mulethi (Licorice) gargle",
+      "Coconut water",
+      "Avoid hot/spicy foods"
+    ]
+  },
+  {
+    "name": "Fever (Jwara)",
+    "symptoms": ["elevated body temperature", "body ache", "chills"],
+    "description": "Imbalance of Agni (digestive fire) and Ama, impacting all Dhatus.",
+    "remedies": [
+      "Giloy (Guduchi) juice",
+      "Light blankets",
+      "Fasting or light diet"
+    ]
+  },
+  {
+    "name": "Thyroid Dysfunction (Galaganda)",
+    "symptoms": ["weight changes", "lethargy or hyperactivity", "neck swelling"],
+    "description": "Kapha imbalance affecting the neck/throat area.",
+    "remedies": [
+      "Kanchanar Guggul",
+      "Trikatu",
+      "Avoid cold foods"
+    ]
+  }
+]
